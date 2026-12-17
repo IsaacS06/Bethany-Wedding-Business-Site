@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bethany's Website</title>
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#fffafb">
+<meta name="description" content="Wedding hair and makeup in Ontario, done wherever you're getting ready.">
+<link rel="stylesheet" href="site.css"></head><body>
+<header class="site-top"><div class="in"><a class="brand" href="#home">Bethany’s Website</a><button class="menu-b" type="button" aria-expanded="false" aria-controls="site-links">Menu</button><nav class="links" id="site-links" aria-label="Main"><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#morning">Plan your morning</a><a href="#questions">Questions</a><a class="btn" href="#inquire">Inquire</a></nav></div></header>
+<main class="page" data-page="home">
+<style>
+[data-page=home] .tour{position:relative;background:var(--petal)}
+[data-page=home] .stage{position:sticky;top:68px;height:calc(100vh - 68px);height:calc(100svh - 68px);min-height:480px;overflow:hidden}
+[data-page=home] .field-bg{position:absolute;inset:0;background:var(--bg);visibility:hidden;will-change:transform}
+[data-page=home] canvas{position:absolute;inset:0;width:100%;height:100%;visibility:hidden}
+[data-page=home] .ready canvas{visibility:visible}
+[data-page=home] .hero{position:absolute;inset:0;display:flex;align-items:center}
+[data-page=home] .hero .in{width:100%}
+[data-page=home] .hero h1{font-size:clamp(60px,min(11.6vw,23vh),190px);line-height:.88;margin-left:-.03em}
+[data-page=home] .hero h1 span{display:block}
+[data-page=home] .hero .lead{max-width:30ch;margin-top:26px}
+[data-page=home] .cap{position:absolute;inset:0;display:flex;align-items:center;visibility:hidden}
+[data-page=home] .cap .in{width:100%}
+[data-page=home] .cap h2{font-size:clamp(46px,min(8.4vw,17vh),136px);line-height:.96;max-width:8.2em}
+[data-page=home] .cap .lead{font-size:clamp(19px,1.8vw,25px);font-weight:500;max-width:34ch;margin-top:24px}
+[data-page=home] .cap.last h2{font-size:clamp(40px,6.4vw,88px);max-width:8.5em}[data-page=home] .cap.last p{margin-top:20px;max-width:40ch}
+[data-page=home] .port .hero,[data-page=home] .port .cap.last{align-items:flex-start;padding-top:clamp(26px,5vh,48px)}
+[data-page=home] .port .hero h1{font-size:min(18.6vw,17vh)}[data-page=home] .port .hero .lead{margin-top:14px}
+[data-page=home] .port .cap h2{font-size:min(14.6vw,11vh)}
+[data-page=home] .port .cap.last{align-items:flex-end;padding:0 0 clamp(22px,5vh,48px)}[data-page=home] .port .cap.last h2{font-size:clamp(36px,9.6vw,64px)}[data-page=home] .port .cap.last p{margin-top:10px}[data-page=home] .port .cap.last .acts{margin-top:16px}
+[data-page=home] .skip{position:absolute;right:var(--gut);top:14px;z-index:3;background:none;border:0;min-height:44px;padding:0 4px;font-size:15px}
+[data-page=home] .fallback{position:absolute;right:var(--gut);bottom:8%;width:min(38vw,380px);aspect-ratio:4/5}[data-page=home] .ready .fallback,[data-page=home] .wait .fallback{display:none}
+[data-page=home] .pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);align-items:center}
+[data-page=home] .pair .lace{aspect-ratio:4/4.7;--r:17px}[data-page=home] .pair p{margin-top:20px}
+</style>
+<section class="tour" aria-label="Welcome">
+ <div class="stage wait">
+  <div class="field-bg pist scal"></div><div class="field-bg pink scal"></div><div class="field-bg milk scal"></div><div class="field-bg pink scal"></div>
+  <div class="hero"><div class="in"><h1><span>Bethany’s</span><span>Website</span></h1><p class="lead">Wedding hair and makeup in Ontario, done wherever you’re getting ready.</p></div></div>
+  <figure class="lace fallback"><img src="photos/updo.jpg" alt="A pearl hair vine being placed in a dark curly updo"></figure>
+  <canvas aria-hidden="true"></canvas>
+  <div class="cap"><div class="in"><h2>Hair that still feels like you</h2><p class="lead">We try it all at a trial first, so nothing on the morning is a surprise.</p></div></div>
+  <div class="cap"><div class="in"><h2>I come to where you are</h2><p class="lead">Your house, the hotel or the venue. You stay in your robe and I bring everything.</p></div></div>
+  <div class="cap"><div class="in"><h2>A calm, unhurried morning</h2><p class="lead">Everyone gets a chair time, and you’re finished well before the photos.</p></div></div>
+  <div class="cap last"><div class="in"><h2>Then it all comes together</h2><p>Hair, veil and finishing touches, with time to spare before the photos.</p><p class="acts"><a class="btn" href="#inquire">Ask about your date</a><a class="link" href="#services">See services</a></p></div></div>
+  <button class="skip link" type="button">Skip ahead</button>
+ </div>
+</section>
+
+<section class="band pist scal after" tabindex="-1" style="outline:0"><div class="in pair">
+ <figure class="lace"><img src="photos/updo.jpg" alt="Bethany placing a pearl hair vine in a dark curly updo" style="object-position:38% 88%"></figure>
+ <div><h2>Your hair, on its best day</h2><p class="lead">This is my first year taking weddings on my own, so every bride gets my full attention. At the trial I write down exactly how we did your hair, so I can do it again on the day.</p><p>Bring a screenshot, a whole board, or just “I don’t know, soft?” All of those are a good place to start.</p><p class="acts"><a class="btn" href="#about">Meet Bethany</a></p></div>
+</div></section>
+
+<section class="band milk scal"><style>
+[data-page=home] .menu{margin-top:clamp(24px,4vw,44px)}
+[data-page=home] .menu a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:4px 40px;align-items:baseline;padding:clamp(16px,2vw,24px) 0;text-decoration:none;background:radial-gradient(circle,var(--leaf) 2px,transparent 2.5px) 0 100%/14px 5px repeat-x}
+[data-page=home] .menu b{font:900 clamp(30px,5.4vw,68px)/1 var(--disp);color:var(--ink);transition:color .2s,transform .35s cubic-bezier(.2,.8,.3,1);transform-origin:0 50%}
+[data-page=home] .menu a:hover b{color:var(--cherry);transform:translateX(18px)}
+</style><div class="in"><h2>What I do</h2>
+ <div class="menu"><a href="#services"><b>Bridal hair</b><span>A trial first, then your look on the day, veil and all.</span></a><a href="#services"><b>Your people</b><span>Bridesmaids, moms, grandmothers and flower girls.</span></a><a href="#services"><b>Makeup</b><span>Soft, skin-first makeup that still reads in photos.</span></a><a href="#services"><b>Finishing touches</b><span>Pearl vines, combs, fresh flowers and veils, placed to stay.</span></a></div>
+ <p class="small" style="margin-top:20px">Services shown are samples until Bethany confirms her list.</p></div></section>
+
+<section class="band pink scal"><style>
+[data-page=home] .rail-h{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:end}
+[data-page=home] .rail-h div{display:flex;gap:10px}[data-page=home] .rail-h button{width:52px;height:52px;border:0;border-radius:50%;background:var(--cherry);color:#fff;display:grid;place-items:center}[data-page=home] .rail-h button:hover{background:var(--ink)}
+[data-page=home] .rail{display:flex;gap:clamp(14px,2vw,26px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(var(--gut),calc((100vw - 1240px)/2 + var(--gut)));padding:34px max(var(--gut),calc((100vw - 1240px)/2 + var(--gut))) 10px;scrollbar-width:none;cursor:grab}
+[data-page=home] .rail::-webkit-scrollbar{display:none}[data-page=home] .rail.drag{cursor:grabbing;scroll-snap-type:none;user-select:none}
+[data-page=home] .rail .lace{flex:none;width:clamp(236px,27vw,360px);aspect-ratio:4/5;scroll-snap-align:start}[data-page=home] .rail .lace:nth-child(even){margin-top:34px;margin-bottom:-0px}[data-page=home] .rail img{pointer-events:none}
+</style><div class="in rail-h"><h2>A few favourites</h2><div><button type="button" data-d="-1" aria-label="Previous photos"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 4 6.500 10l6 6"/></svg></button><button type="button" data-d="1" aria-label="Next photos"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m7.500 4 6 6-6 6"/></svg></button></div></div>
+ <div class="rail" tabindex="0" role="group" aria-label="Photo strip">
+ <figure class="lace"><img src="photos/updo.jpg" alt="Curly updo with a pearl hair vine" style="object-position:30% 95%"></figure><figure class="lace"><img src="photos/vanity.jpg" alt="Hand with a gold bracelet beside a pink vase of flowers"></figure><figure class="lace shot" style="background:var(--pist)"><figcaption>Photo to take: long waves with a veil, from behind, by a window</figcaption></figure><figure class="lace"><img src="photos/kit.jpg" alt="Makeup laid out on a cream chair"></figure><figure class="lace shot" style="background:var(--milk)"><figcaption>Photo to take: bride and bridesmaids laughing in robes</figcaption></figure><figure class="lace"><img src="photos/portrait.jpg" alt="Bethany on a cream sofa in a sage floral dress" style="object-position:60% 30%"></figure></div>
+ <div class="in"><p class="acts"><a class="link" href="#gallery">See the whole gallery</a><span class="small">Photos are samples for now.</span></p></div></section>
+
+<section class="band deep scal"><style>
+[data-page=home] .day{display:grid;gap:12px;margin-top:8px}[data-page=home] .day li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;align-items:center;font-weight:700}
+[data-page=home] .day i{font-style:normal;display:flex;align-items:center;min-height:46px;padding:6px 30px 6px 16px;margin-left:var(--o);width:var(--w);background:var(--c);color:var(--ink);clip-path:polygon(0 0,100% 0,calc(100% - 13px) 50%,100% 100%,0 100%);font-size:15.5px;line-height:1.2}
+@media(max-width:820px){[data-page=home] .pair{grid-template-columns:minmax(0,1fr)}[data-page=home] .menu a{grid-template-columns:minmax(0,1fr)}[data-page=home] .day i{margin-left:0;width:calc(var(--w) + 30%);max-width:100%}}
+</style><div class="in pair"><div><h2>What time does everyone need to be up?</h2><p class="lead">Tell the planner your ceremony time and who’s getting ready. It works backwards and gives each person a chair time.</p><p class="acts"><a class="btn" href="#morning">Plan your wedding morning</a></p></div>
+ <ol class="day"><li>8:00<i style="--o:0%;--w:34%;--c:var(--pist)">Set up</i></li><li>8:30<i style="--o:8%;--w:66%;--c:var(--petal)">Bridesmaids</i></li><li>11:00<i style="--o:26%;--w:58%;--c:#fff">The bride</i></li><li>12:30<i style="--o:44%;--w:50%;--c:var(--pist)">Touch-ups and veil</i></li><li>1:00<i style="--o:60%;--w:40%;--c:var(--petal)">Photos</i></li></ol></div></section>
+<script>{const r=document.querySelector('[data-page=home]'),rail=r.querySelector('.rail'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,beh=calm?'auto':'smooth';
+const by=d=>rail.scrollBy({left:d*(rail.children[0].offsetWidth+24),behavior:beh});
+r.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>by(+b.dataset.d));
+rail.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();by(d)}};
+let x0=null,s0;rail.onpointerdown=e=>{if(e.pointerType=='mouse'){x0=e.clientX;s0=rail.scrollLeft;rail.setPointerCapture(e.pointerId);rail.classList.add('drag')}};rail.onpointermove=e=>{if(x0!==null)rail.scrollLeft=s0-(e.clientX-x0)};rail.onpointerup=rail.onpointercancel=()=>{x0=null;rail.classList.remove('drag')};
+r.querySelector('.skip').onclick=()=>{const a=r.querySelector('.after');scrollTo({top:a.getBoundingClientRect().top+scrollY-68});a.focus({preventScroll:true})}}</script>
+</main>
+<main class="page" data-page="services" hidden>
+<style>
+[data-page=services] .top{display:grid;gap:22px clamp(32px,6vw,90px)}
+[data-page=services] .top .lead{margin:0}
+[data-page=services] .top .small{margin-top:12px;color:var(--ink)}
+[data-page=services] .row{display:flex;align-items:baseline;align-items:last baseline;gap:12px}
+[data-page=services] .row i{flex:1 1 24px;min-width:20px;border-bottom:4px dotted var(--leaf)}
+[data-page=services] .row b{flex:none;font:800 clamp(21px,2.2vw,29px)/1 var(--body)}
+[data-page=services] .row h2{font-size:31px}
+[data-page=services] .spread h2{max-width:6.2em}
+[data-page=services] .it>p{margin-top:14px;max-width:54ch}
+[data-page=services] .it dl{margin-top:16px;display:grid;gap:8px}
+[data-page=services] .it dl div{display:flex;align-items:baseline;gap:10px}
+[data-page=services] .it dl div::before{content:"";order:1;flex:1;min-width:16px;border-bottom:2px dotted var(--leaf)}
+[data-page=services] .it dt{font-weight:600}
+[data-page=services] .it dd{order:2;text-align:right;font-weight:600;color:var(--cherry);font-variant-numeric:tabular-nums}
+[data-page=services] .main .row h2{font-size:clamp(44px,9vw,124px)}
+[data-page=services] .main .row b{font-size:clamp(25px,4.2vw,56px)}
+[data-page=services] .main .inc{display:grid;gap:22px;margin-top:18px}
+[data-page=services] .main .inc>*{margin:0;align-content:start}
+[data-page=services] .spread{display:grid;gap:56px;margin-top:clamp(56px,7vw,96px)}
+[data-page=services] .leaf{display:grid;gap:56px;align-content:start}
+[data-page=services] .wide{height:clamp(390px,50vw,780px);background:var(--pist)}
+[data-page=services] .wide img{width:100%;height:100%;object-fit:cover;object-position:50% 82%}
+[data-page=services] .build{display:grid;gap:0 clamp(32px,6vw,84px);margin-top:36px}
+[data-page=services] .opt{display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:center;min-height:68px;padding:12px 0;border-bottom:2px dotted var(--leaf)}
+[data-page=services] label.opt{cursor:pointer}
+[data-page=services] .opt strong{display:block;font-size:19px;line-height:1.3}
+[data-page=services] .opt .small{display:block;line-height:1.4}
+[data-page=services] .opt input[type=checkbox]{appearance:none;width:44px;height:44px;margin:0;background:#fff;border:2px solid var(--leaf);border-radius:50%;cursor:pointer;display:grid;place-items:center}
+[data-page=services] .opt input[type=checkbox]:checked{background:var(--cherry);border-color:var(--cherry)}
+[data-page=services] .opt input[type=checkbox]:checked::after{content:"";width:9px;height:17px;margin-top:-4px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg)}
+[data-page=services] .opt input[type=checkbox]:disabled{opacity:.45;cursor:default}
+[data-page=services] .step{display:flex;align-items:center}
+[data-page=services] .step button{width:46px;height:46px;border:0;border-radius:50%;background:var(--ink);color:#fff;font-size:24px;line-height:1}
+[data-page=services] .step button:hover{background:var(--cherry)}
+[data-page=services] .step button:disabled{background:var(--milk);color:var(--ink2);cursor:default}
+[data-page=services] .step input{width:50px;height:46px;border:0;background:none;text-align:center;font-weight:800;font-size:21px;appearance:textfield;-moz-appearance:textfield}
+[data-page=services] .step input::-webkit-inner-spin-button{appearance:none;margin:0}
+[data-page=services] .slip{display:contents}
+[data-page=services] .tot{position:sticky;bottom:0;z-index:3;margin:0 calc(-1*var(--gut));padding:14px var(--gut) 16px;background:var(--cherry);color:#fff}
+[data-page=services] .tot output{display:block;font:900 clamp(34px,4.6vw,58px)/1.05 var(--disp)}
+[data-page=services] .rib{display:flex;gap:3px;height:12px;margin-top:10px}
+[data-page=services] .rib span{background:var(--petal);transition:flex-grow .3s}
+[data-page=services] .rib span:nth-child(even){background:var(--pist)}
+[data-page=services] .det{margin:0 calc(-1*var(--gut));padding:22px var(--gut) 32px;background:var(--milk)}
+[data-page=services] .det li{display:flex;justify-content:space-between;gap:16px;padding:5px 0}
+[data-page=services] .det li span:last-child{flex:none;font-weight:700;font-variant-numeric:tabular-nums}
+[data-page=services] .det>p{margin-top:14px}
+[data-page=services] .steps{display:grid;gap:40px;margin-top:44px}
+[data-page=services] .steps .when{display:inline-block;margin-bottom:14px;padding:7px 30px 7px 16px;background:var(--petal);color:var(--ink);font-weight:700;line-height:1.35;clip-path:polygon(0 0,100% 0,calc(100% - 13px) 50%,100% 100%,0 100%)}
+[data-page=services] .steps p{margin-top:10px}
+@media(min-width:860px){
+[data-page=services] .top{grid-template-columns:1.25fr 1fr;align-items:end}
+[data-page=services] .main .inc{grid-template-columns:1.25fr 1fr;gap:clamp(32px,6vw,90px);margin-top:26px}
+[data-page=services] .spread h2{max-width:none;font-size:clamp(25px,2.6vw,38px)}
+[data-page=services] .spread .row b{font-size:clamp(18px,1.8vw,25px)}
+[data-page=services] .spread{grid-template-columns:1fr 1fr;gap:0}
+[data-page=services] .leaf:first-child{padding-right:clamp(28px,4.5vw,64px);border-right:2px solid var(--petal)}
+[data-page=services] .leaf:last-child{padding-left:clamp(28px,4.5vw,64px)}
+[data-page=services] .wide img{object-position:50% 68%}
+[data-page=services] .build{grid-template-columns:1.2fr 1fr;align-items:start}
+[data-page=services] .slip{display:block;position:sticky;top:104px}
+[data-page=services] .tot{position:static;margin:0;padding:26px 30px}
+[data-page=services] .det{margin:0;padding:24px 30px 34px}
+[data-page=services] .steps{grid-template-columns:repeat(4,1fr);gap:clamp(20px,2.6vw,38px)}
+[data-page=services] .steps li:nth-child(2){margin-top:44px}
+[data-page=services] .steps li:nth-child(3){margin-top:88px}
+[data-page=services] .steps li:nth-child(4){margin-top:132px}
+}
+</style>
+
+<section class="band open pink"><div class="in open-ish top">
+  <h1>The hair menu</h1>
+  <div><p class="lead">What I do on a wedding day, how long you’ll be in the chair, and what it costs.</p>
+  <p class="small">Services, times and prices here are samples until I finalize my list.</p></div>
+</div></section>
+
+<section class="band milk scal"><div class="in">
+  <article class="it main">
+    <div class="row"><h2>Bridal hair</h2><i></i><b>$000</b></div>
+    <div class="inc">
+      <p class="lead">Your trial is included. We try the style with your veil and hairpiece, I take photos and notes, and on the morning I repeat what we agreed on. Prep, pinning, setting and a final check once you’re in your dress are all part of it.</p>
+      <dl><div><dt>Trial, on a separate day</dt><dd>2 hours</dd></div><div><dt>Wedding morning</dt><dd>1 hour 30</dd></div></dl>
+    </div>
+  </article>
+  <div class="spread">
+    <div class="leaf">
+      <article class="it">
+        <div class="row"><h2>Bridal party hair</h2><i></i><b>$000 each</b></div>
+        <p>Updos, half-up styles, waves or braids. Everyone can match, or each person can wear what suits them. Send me one photo per person ahead of time so nobody is deciding in the chair.</p>
+        <dl><div><dt>Bridesmaids</dt><dd>45 min</dd></div><div><dt>Mothers and grandmothers</dt><dd>45 min</dd></div><div><dt>Flower girls</dt><dd>20 min</dd></div></dl>
+      </article>
+      <article class="it">
+        <div class="row"><h2>Makeup</h2><i></i><b>$000 each</b></div>
+        <p>A sample offering for now. Skin prep, full makeup matched in daylight, lashes if you’d like them, and a lip colour to keep for touch-ups. Brides can add it to the hair trial.</p>
+        <dl><div><dt>Bride</dt><dd>1 hour</dd></div><div><dt>Bridesmaids and mothers</dt><dd>45 min</dd></div></dl>
+      </article>
+    </div>
+    <div class="leaf">
+      <article class="it">
+        <div class="row"><h2>Veil and accessories</h2><i></i><b>$000</b></div>
+        <p>Combs, pins, vines and veils, anchored so they stay put through hugs and photos. I’ll also show someone how to take the veil out after the ceremony without pulling your hair down.</p>
+        <dl><div><dt>Placing and securing</dt><dd>15 min</dd></div></dl>
+      </article>
+      <article class="it">
+        <div class="row"><h2>Extensions and padding</h2><i></i><b>$000</b></div>
+        <p>For length, or for an updo that needs more to hold on to. I curl and blend your clip-ins, or tuck in padding where your hair needs shape. Bring the clip-ins clean, dry and matched to your colour.</p>
+        <dl><div><dt>Prep and blending</dt><dd>30 min</dd></div></dl>
+      </article>
+      <article class="it">
+        <div class="row"><h2>Travel and early starts</h2><i></i><b>$000</b></div>
+        <p>I come to your house, hotel or venue from Town name. Travel is priced by distance, and starts before 7 am have a set fee. Both go in your quote, so there’s nothing extra on the day.</p>
+        <dl><div><dt>Setting up before the first chair</dt><dd>20 min</dd></div></dl>
+      </article>
+    </div>
+  </div>
+</div></section>
+
+<figure class="wide"><img src="photos/updo.jpg" alt="Bethany placing a pearl and flower hair vine into a dark curly updo" loading="lazy"></figure>
+
+<section class="band pist scal"><div class="in">
+  <h2>Build your booking</h2>
+  <p class="lead" style="margin-top:16px">Tick what you’d like and add your people. You’ll see how long it takes with one stylist.</p>
+  <div class="build">
+    <div>
+      <label class="opt" for="services-hair"><span><strong>Bridal hair</strong><span class="small">1 hour 30, plus a trial on another day</span></span><input type="checkbox" id="services-hair" data-m="90" data-n="Bridal hair" checked></label>
+      <label class="opt" for="services-makeup"><span><strong>Bridal makeup</strong><span class="small">1 hour</span></span><input type="checkbox" id="services-makeup" data-m="60" data-n="Bridal makeup"></label>
+      <label class="opt" for="services-veil"><span><strong>Veil and accessories</strong><span class="small">15 min</span></span><input type="checkbox" id="services-veil" data-m="15" data-n="Veil and accessories"></label>
+      <label class="opt" for="services-ext"><span><strong>Extensions or padding</strong><span class="small">30 min</span></span><input type="checkbox" id="services-ext" data-m="30" data-n="Extensions or padding"></label>
+      <div class="opt"><label for="services-maids"><strong>Bridesmaids</strong><span class="small">Hair, 45 min each</span></label><div class="step"><button type="button" data-d="-1" aria-label="One fewer bridesmaid">&minus;</button><input type="number" inputmode="numeric" id="services-maids" min="0" max="12" value="3" data-m="45" data-n="Bridesmaids"><button type="button" data-d="1" aria-label="One more bridesmaid">+</button></div></div>
+      <div class="opt"><label for="services-moms"><strong>Mothers</strong><span class="small">Hair, 45 min each</span></label><div class="step"><button type="button" data-d="-1" aria-label="One fewer mother">&minus;</button><input type="number" inputmode="numeric" id="services-moms" min="0" max="12" value="1" data-m="45" data-n="Mothers"><button type="button" data-d="1" aria-label="One more mother">+</button></div></div>
+      <div class="opt"><label for="services-girls"><strong>Flower girls</strong><span class="small">Hair, 20 min each</span></label><div class="step"><button type="button" data-d="-1" aria-label="One fewer flower girl">&minus;</button><input type="number" inputmode="numeric" id="services-girls" min="0" max="12" value="0" data-m="20" data-n="Flower girls"><button type="button" data-d="1" aria-label="One more flower girl">+</button></div></div>
+      <label class="opt" for="services-party"><span><strong>Makeup for bridesmaids and mothers</strong><span class="small">45 min each</span></span><input type="checkbox" id="services-party"></label>
+      <label class="opt" for="services-travel"><span><strong>Travel to you</strong><span class="small">Quoted by distance, not counted as chair time</span></span><input type="checkbox" id="services-travel" checked></label>
+    </div>
+    <div class="slip">
+      <div class="tot"><span>Chair time on the morning</span><output id="services-total" aria-live="polite">5 hours</output><div class="rib" aria-hidden="true"></div></div>
+      <div class="det"><ul></ul><p id="services-note"></p><div class="acts"><a class="btn" href="#inquire">Ask about your date</a><a class="link" href="#morning">Plan the morning</a></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band deep scal"><div class="in">
+  <h2>How booking works</h2>
+  <ol class="steps">
+    <li><span class="when">Once you have a date</span><h3>Ask about it</h3><p>Send me your date, where you’re getting ready and how many people need hair. I’ll tell you if I’m free and send a quote.</p></li>
+    <li><span class="when">When you’re ready</span><h3>Retainer and contract</h3><p>A $000 retainer and a signed contract hold your date. The contract lists who’s in the chair, the times and the total.</p></li>
+    <li><span class="when">6 to 12 weeks before</span><h3>Your trial</h3><p>Bring your veil, your hairpiece and a few photos. We settle the style, and I write the schedule for the morning.</p></li>
+    <li><span class="when">The wedding day</span><h3>The morning</h3><p>I set up, start with the bridal party and finish you near the end so you’re fresh for photos. The veil goes in last.</p></li>
+  </ol>
+  <div class="acts" style="margin-top:48px"><a class="btn" href="#inquire">Ask about your date</a><a class="link" href="#questions">Read common questions</a></div>
+</div></section>
+
+<script>{
+const root=document.querySelector('[data-page=services]'),$=s=>root.querySelector('#services-'+s),b=root.querySelector('.build');
+const t=m=>{const h=Math.floor(m/60),r=m%60;return [h&&h+(h>1?' hours':' hour'),r&&r+' min'].filter(Boolean).join(' ')||'0 min'};
+const val=i=>Math.min(12,Math.max(0,Math.floor(+i.value)||0));
+const sum=()=>{
+  const L=[];
+  b.querySelectorAll('[data-m]').forEach(i=>{const c=i.type=='checkbox'?+i.checked:val(i);if(c)L.push([i.dataset.n+(i.type=='number'?' x '+c:''),c*i.dataset.m])});
+  const p=val($('maids'))+val($('moms'));$('party').disabled=!p;
+  if($('party').checked&&p)L.push(['Makeup for bridesmaids and mothers x '+p,p*45]);
+  const m=L.reduce((a,l)=>a+l[1],0),out=t(m);
+  if($('total').textContent!=out)$('total').textContent=out;
+  b.querySelector('.rib').replaceChildren(...L.map(l=>{const s=document.createElement('span');s.style.flex=l[1]+' 1 0';return s}));
+  if($('travel').checked)L.push(['Travel to you','Quoted']);
+  b.querySelector('.det ul').replaceChildren(...L.map(l=>{const li=document.createElement('li');for(const x of[l[0],l[1]>0?t(l[1]):l[1]]){const s=document.createElement('span');s.textContent=x;li.append(s)}return li}));
+  $('note').textContent=!m?'Tick a service or add someone to start your list.':m>360?"That's more than one stylist should take on in a morning. Ask me anyway, and we can talk about a second stylist or a shorter list.":m>270?'This fits, with an early start. Leave another 30 minutes or so for running behind.':'This fits comfortably in a morning. Leave another 30 minutes or so for running behind.';
+  b.querySelectorAll('.step').forEach(s=>{const i=s.children[1],v=val(i);s.children[0].disabled=v<1;s.children[2].disabled=v>11});
+};
+b.addEventListener('click',e=>{const k=e.target.closest('[data-d]');if(!k)return;const i=k.parentNode.children[1];i.value=Math.min(12,Math.max(0,val(i)+ +k.dataset.d));i.dispatchEvent(new Event('input',{bubbles:true}));if(k.disabled)i.focus({preventScroll:true})});
+b.addEventListener('input',sum);
+b.addEventListener('change',e=>{if(e.target.type=='number')e.target.value=val(e.target);sum()});
+sum();
+}</script>
+</main>
+<main class="page" data-page="gallery" hidden>
+<style>
+[data-page=gallery] .top{display:grid;gap:8px 48px;align-items:end}
+[data-page=gallery] .chips{margin:34px 0 22px}
+[data-page=gallery] .mosaic{--row:140px;display:grid;gap:10px;grid-template-columns:repeat(2,1fr);grid-auto-rows:var(--row);grid-template-areas:"a a" "a a" "a a" "b b" "c d" "c d" "c e" "f e" "f e" "g g" "g g" "h i" "h i" "h j" "k j" "k j" "l l" "l l" "m m" "n n"}
+[data-page=gallery] .mosaic[data-n="4"]{grid-template-areas:"a a" "a a" "a a" "b b" "c d" "c d"}
+[data-page=gallery] .mosaic[data-n="5"]{grid-template-areas:"a a" "a a" "b c" "b c" "d d" "d d" "e e"}
+[data-page=gallery] .mosaic li{container-type:size}
+[data-page=gallery] .mosaic li:has(:focus-visible){outline:3px solid var(--cherry);outline-offset:2px}
+[data-page=gallery] .mosaic figure{width:100%;height:100%;background:var(--c,var(--petal))}
+[data-page=gallery] .mosaic button{display:block;width:100%;height:100%;padding:0;border:0;background:none;outline:0;cursor:zoom-in}
+[data-page=gallery] .crop{object-position:var(--p,50% 50%);transform:scale(var(--z,1));transform-origin:var(--o,50% 50%)}
+[data-page=gallery] .mosaic .crop{transition:transform .5s}
+[data-page=gallery] .mosaic button:hover .crop{transform:scale(calc(var(--z,1)*1.05))}
+[data-page=gallery] .shot{background:var(--c,var(--petal));color:var(--t,var(--ink));grid-template:minmax(0,1fr) auto/100%;gap:12px;padding:26px 14px 24px}
+[data-page=gallery] .shot svg{width:100%;height:100%;max-height:250px}
+[data-page=gallery] .shot figcaption{font-size:15px;line-height:1.3}
+[data-page=gallery] svg{fill:none;stroke:var(--s,var(--cherry));stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+@container (aspect-ratio>1.6){[data-page=gallery] .shot{grid-template:100%/36% minmax(0,1fr);padding:20px 24px 20px 14px;text-align:left}[data-page=gallery] .shot figcaption{justify-self:start}}
+@container (min-width:400px) and (min-height:300px){[data-page=gallery] .shot figcaption{font-size:20px}}
+[data-page=gallery] .g{--c:var(--pist)}[data-page=gallery] .l{--c:var(--leaf);--s:#fff}[data-page=gallery] .r{--c:var(--cherry);--t:#fff;--s:var(--petal)}
+[data-page=gallery].moving .mosaic li{view-transition-name:var(--vt)}
+[data-page=gallery] dialog{width:min(940px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);padding:16px;border:0;background:var(--milk);color:var(--ink)}
+[data-page=gallery] dialog::backdrop{background:rgb(31 58 44/.82)}
+[data-page=gallery] .view{display:grid;gap:16px}
+[data-page=gallery] .big{height:min(66dvh,125vw);margin-inline:auto;overflow:hidden;max-width:100%}
+[data-page=gallery] .big img{height:100%;width:100%;object-fit:cover}
+[data-page=gallery] .words{display:flex;flex-direction:column;gap:8px}
+[data-page=gallery] .nav{display:flex;flex-wrap:wrap;gap:8px}
+[data-page=gallery] .nav button{min-height:46px;padding:8px 16px;border:2px solid var(--leaf);border-radius:999px;background:#fff;font-weight:700}
+[data-page=gallery] .nav button:hover{background:var(--pist)}
+[data-page=gallery] .guide{margin-top:clamp(28px,4vw,52px)}
+[data-page=gallery] .guide article{display:grid;gap:18px 40px;padding-block:34px;border-top:3px dotted var(--leaf)}
+[data-page=gallery] .guide h3{font-size:clamp(34px,4.6vw,58px)}
+[data-page=gallery] .guide h3+p{margin-top:12px}
+[data-page=gallery] .guide svg{width:92px;height:92px}
+[data-page=gallery] dl{display:grid;gap:12px}[data-page=gallery] dt{font-weight:700;color:var(--cherry)}
+@media(min-width:700px){
+[data-page=gallery] .view{grid-template-columns:auto minmax(220px,1fr);gap:28px;align-items:end}
+[data-page=gallery] .big{height:min(80dvh,760px)}
+[data-page=gallery] dl div{display:grid;grid-template-columns:104px 1fr}}
+@media(min-width:860px){
+[data-page=gallery] .top{grid-template-columns:1.9fr 1fr}[data-page=gallery] h1{font-size:clamp(60px,6.6vw,86px)}
+[data-page=gallery] .mosaic{--row:clamp(165px,15.5vw,196px);gap:14px;grid-template-columns:repeat(4,1fr);grid-template-areas:"a a b b" "a a c d" "a a c d" "e f f g" "e f f g" "h h i g" "h h i j" "k l l j" "k l l j" "m m n n"}
+[data-page=gallery] .mosaic[data-n="4"]{grid-template-areas:"a a b b" "a a c d" "a a c d"}
+[data-page=gallery] .mosaic[data-n="5"]{grid-template-areas:"a a b c" "a a b c" "d d e e" "d d e e"}
+[data-page=gallery] .guide article{grid-template-columns:110px 1fr 1.15fr;align-items:start}
+[data-page=gallery] .guide svg{width:110px;height:110px}}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="gallery-bun" viewBox="0 0 120 120"><path d="M42 82C24 76 18 62 20 46 24 12 96 12 100 46c2 16-4 30-22 36M42 26C30 44 38 60 50 68M60 21v42M78 26c12 18 4 34-8 42"/><circle cx="60" cy="86" r="23"/><path d="M60 87c-3-5 4-9 8-5 6 6 1 15-8 13-12-2-13-16-4-21"/></symbol>
+<symbol id="gallery-half" viewBox="0 0 120 120"><path d="M60 32C44 12 22 12 24 30c1 16 22 15 36 2 16-20 38-20 36-2-1 16-22 15-36 2ZM54 37 44 58M66 37l10 21M28 52c-12 18 10 28 0 60M44 66c-9 15 8 24 0 48M60 48c-9 22 9 36 0 66M76 66c-9 15 8 24 0 48M92 52c-12 18 10 28 0 60"/></symbol>
+<symbol id="gallery-wave" viewBox="0 0 120 120"><path d="M22 6c-18 26 18 40 0 66-7 12-4 24 6 34M41 6c-18 26 18 40 0 66-7 14-4 28 4 40M60 6c-18 26 18 40 0 66-7 14-5 30 0 42M79 6c-18 26 18 40 0 66-7 14-7 28-8 40M98 6c-18 26 18 40 0 66-7 12-9 24-14 34"/></symbol>
+<symbol id="gallery-braid" viewBox="0 0 120 120"><path d="M60 22C50 4 32 4 36 20c3 12 20 14 24 2 4 12 21 10 24-2C88 4 70 4 60 22ZM60 30C40 26 34 38 60 52 86 38 80 26 60 30ZM60 48C38 42 34 56 60 69 86 56 82 42 60 48ZM60 65C42 60 38 73 60 85 82 73 78 60 60 65ZM60 81C47 78 44 88 60 98 76 88 73 78 60 81ZM60 98v18M60 98l-9 15M60 98l9 15"/></symbol>
+<symbol id="gallery-stem" viewBox="0 0 120 120"><path d="M16 104C38 92 78 66 100 18M44 86C36 70 24 68 18 74c6 14 16 16 26 12ZM68 64c14 10 28 4 30-4-10-8-22-6-30 4ZM64 68C62 50 48 44 40 48c0 14 12 22 24 20Z"/><circle cx="102" cy="13" r="8"/><circle cx="82" cy="24" r="6"/><circle cx="108" cy="36" r="6"/><circle cx="26" cy="104" r="5"/></symbol>
+</defs></svg>
+
+<section class="band open blush">
+<div class="in open-ish">
+<div class="top"><h1>Wedding hair, up, down and in between</h1>
+<p class="lead">This is my first wedding season on my own, so the photos here are samples for now. The coloured frames are saved for my branding shoot and my first brides.</p></div>
+<fieldset class="chips"><legend class="vh">Show a style</legend>
+<label><input type="radio" name="gallery-f" id="gallery-f-all" value="all" checked><span>Everything</span></label>
+<label><input type="radio" name="gallery-f" id="gallery-f-up" value="up"><span>Updos</span></label>
+<label><input type="radio" name="gallery-f" id="gallery-f-half" value="half"><span>Half up</span></label>
+<label><input type="radio" name="gallery-f" id="gallery-f-down" value="down"><span>Down and waves</span></label>
+<label><input type="radio" name="gallery-f" id="gallery-f-braid" value="braid"><span>Braids</span></label>
+<label><input type="radio" name="gallery-f" id="gallery-f-detail" value="detail"><span>Details</span></label></fieldset>
+<p class="vh" id="gallery-count" aria-live="polite"></p>
+<ul class="mosaic" data-n="14">
+<li data-k="up"><figure class="lace"><button type="button" aria-haspopup="dialog" data-cap="Curly updo with a pearl vine" data-say="The curls are left as curls and pinned up loosely, with a few pieces out around the face."><img class="crop" style="--p:20% 88%" src="photos/updo.jpg" alt="Pearl hair vine being placed in a dark curly updo"></button></figure></li>
+<li data-k="braid"><figure class="lace shot g"><svg aria-hidden="true"><use href="#gallery-braid"/></svg><figcaption>Crown braid on a flower girl, from just above</figcaption></figure></li>
+<li data-k="braid"><figure class="lace shot"><svg aria-hidden="true"><use href="#gallery-braid"/></svg><figcaption>Fishtail braid over one shoulder, from the side</figcaption></figure></li>
+<li data-k="detail"><figure class="lace"><button type="button" aria-haspopup="dialog" data-cap="Makeup laid out and ready" data-say="Everything comes out of the bag before anyone sits down."><img class="crop" style="--p:38% 85%" src="photos/kit.jpg" alt="Hand reaching for makeup laid out on a cream chair" loading="lazy"></button></figure></li>
+<li data-k="half detail"><figure class="lace shot r"><svg aria-hidden="true"><use href="#gallery-half"/></svg><figcaption>Half up twist with the veil comb tucked underneath</figcaption></figure></li>
+<li data-k="down"><figure class="lace shot g"><svg aria-hidden="true"><use href="#gallery-wave"/></svg><figcaption>Loose waves from behind while the dress is buttoned</figcaption></figure></li>
+<li data-k="down"><figure class="lace"><button type="button" aria-haspopup="dialog" data-cap="Soft, brushed-out waves" data-say="These ones are on me. Face-framing pieces curled away from the face, then brushed until they soften."><img class="crop" style="--p:60% 35%" src="photos/portrait.jpg" alt="Bethany on a cream sofa, her blonde hair in soft waves" loading="lazy"></button></figure></li>
+<li data-k="up"><figure class="lace shot"><svg aria-hidden="true"><use href="#gallery-bun"/></svg><figcaption>Low bun with the veil in, straight from behind</figcaption></figure></li>
+<li data-k="half braid"><figure class="lace shot l"><svg aria-hidden="true"><use href="#gallery-half"/></svg><figcaption>Half up, small braids drawn back from the temples</figcaption></figure></li>
+<li data-k="down"><figure class="lace shot"><svg aria-hidden="true"><use href="#gallery-wave"/></svg><figcaption>Long waves under a cathedral veil, by a window</figcaption></figure></li>
+<li data-k="detail"><figure class="lace"><button type="button" aria-haspopup="dialog" data-cap="The getting-ready table" data-say="Flowers, a mirror and a lip colour to touch up with later."><img class="crop" style="--p:70% 60%" src="photos/vanity.jpg" alt="Hand with a gold bracelet beside a pink vase and a compact" loading="lazy"></button></figure></li>
+<li data-k="up detail"><figure class="lace"><button type="button" aria-haspopup="dialog" data-cap="Pearl vine, up close" data-say="A vine goes in last. It follows the line where the smooth hair meets the curls, so the pins stay hidden."><img class="crop" style="--p:20% 55%;--z:1.8;--o:19% 77%" src="photos/updo.jpg" alt="Close view of pearl and flower beads on a hair vine" loading="lazy"></button></figure></li>
+<li data-k="up half down braid"><figure class="lace shot g"><svg aria-hidden="true"><use href="#gallery-wave"/></svg><figcaption>The whole bridal party from behind, every style in one row</figcaption></figure></li>
+<li data-k="half detail"><figure class="lace shot"><svg aria-hidden="true"><use href="#gallery-stem"/></svg><figcaption>Fresh flowers going into a half up style, hands in frame</figcaption></figure></li>
+</ul>
+</div>
+<dialog id="gallery-box" aria-labelledby="gallery-cap"><div class="view"><div class="big"><img alt=""></div>
+<div class="words"><div aria-live="polite"><h2 id="gallery-cap" style="font-size:clamp(25px,3vw,36px)"></h2><p id="gallery-say" style="margin-top:8px"></p><p class="small" id="gallery-pos" style="margin-top:8px"></p></div>
+<div class="nav"><button type="button" data-go="-1">Previous</button><button type="button" data-go="1">Next</button><button type="button" data-shut>Close</button></div></div></div></dialog>
+</section>
+
+<section class="band pist scal"><div class="in">
+<h2>Which one is you?</h2>
+<p class="lead" style="margin-top:16px">Start with the dress and the veil, then your own hair. These are starting points, and the trial is where we bend them.</p>
+<div class="guide">
+<article><svg aria-hidden="true"><use href="#gallery-bun"/></svg><div><h3>Updos</h3><p>All of your hair pinned up, from a smooth low chignon to a loose curly bun. It’s the style that holds best through heat, wind and a long dance floor.</p></div>
+<dl><div><dt>Veil</dt><dd>The easiest match. The comb sits just above or below the bun and has pins to grip.</dd></div><div><dt>Neckline</dt><dd>High necks, lace collars and open backs, because nothing covers them.</dd></div><div><dt>Hair length</dt><dd>Past the shoulders is simplest. A long bob can work with a low style, sometimes with padding or extensions.</dd></div></dl></article>
+<article><svg aria-hidden="true"><use href="#gallery-half"/></svg><div><h3>Half up</h3><p>The top section is twisted, braided or pinned back and the rest is left down. You keep the length, and it stays off your face.</p></div>
+<dl><div><dt>Veil</dt><dd>The pinned section anchors the comb. It still looks finished when the veil comes off for dinner.</dd></div><div><dt>Neckline</dt><dd>Sweetheart, off the shoulder and most V-necks.</dd></div><div><dt>Hair length</dt><dd>Anything that reaches the shoulders. Clip-in extensions help if you’d like it fuller.</dd></div></dl></article>
+<article><svg aria-hidden="true"><use href="#gallery-wave"/></svg><div><h3>Down and waves</h3><p>Curled, cooled and brushed out, either loose or set into one smooth, glossy wave. It moves the most, so it softens as the day goes on.</p></div>
+<dl><div><dt>Veil</dt><dd>It needs a small hidden braid or some backcombing at the crown for the comb to hold on to. Long, heavy veils are harder.</dd></div><div><dt>Neckline</dt><dd>Strapless and simple V-necks. Lace collars tend to catch and get hidden.</dd></div><div><dt>Hair length</dt><dd>Any length. Very fine or very straight hair drops sooner, so we’d test it at your trial.</dd></div></dl></article>
+<article><svg aria-hidden="true"><use href="#gallery-braid"/></svg><div><h3>Braids</h3><p>One full braid over the shoulder, a crown around the head, or a small braid hidden inside another style. Highlights make the pattern show, and dark hair looks best with a wider, pulled-out braid.</p></div>
+<dl><div><dt>Veil</dt><dd>A crown braid holds a comb well. With a side braid, the veil sits higher at the back.</dd></div><div><dt>Neckline</dt><dd>One shoulder, off the shoulder and floaty sleeves.</dd></div><div><dt>Hair length</dt><dd>Long hair for a side braid, unless we add extensions. Shoulder length is enough for a small accent braid.</dd></div></dl></article>
+</div></div></section>
+
+<section class="band deep scal"><div class="in">
+<h2>Found one you like?</h2>
+<p class="lead" style="margin-top:16px">Send it with your date. A photo of your dress and one of your hair on a normal day will help me even more.</p>
+<div class="acts"><a class="btn" href="#inquire">Ask about your date</a><a class="link" href="#about">Try the hair mood picker</a></div>
+</div></section>
+<script>{
+const root=document.querySelector('[data-page=gallery]'),$=s=>root.querySelector(s),grid=$('.mosaic'),tiles=[...grid.children],box=$('dialog'),img=box.querySelector('img');
+let now='all',list=[],at=0;
+tiles.forEach((t,i)=>t.style.setProperty('--vt','gallery-t'+i));
+const lay=()=>{let n=0;tiles.forEach(t=>{t.hidden=now!=='all'&&!t.dataset.k.split(' ').includes(now);if(!t.hidden)t.style.gridArea='abcdefghijklmn'[n++]});grid.dataset.n=n;$('#gallery-count').textContent=n+' frames shown'};
+const pick=()=>{const v=$('[name=gallery-f]:checked').value;if(v===now)return;now=v;
+ if(document.startViewTransition&&!root.hidden&&!matchMedia('(prefers-reduced-motion:reduce)').matches){root.classList.add('moving');const t=document.startViewTransition(lay);t.ready.catch(()=>{});t.finished.finally(()=>root.classList.remove('moving'))}else lay()};
+lay();pick();
+$('.chips').addEventListener('input',pick);$('.chips').addEventListener('change',pick);addEventListener('page:show',pick);
+const show=i=>{at=(i+list.length)%list.length;const b=list[at],s=b.firstElementChild;img.src=s.getAttribute('src');img.alt=s.alt;
+ const close=s.style.getPropertyValue('--z');img.className=close?'crop':'';img.style.cssText=close?s.style.cssText:'';
+ $('.big').style.aspectRatio=close?'4/5':'7/10';
+ $('#gallery-cap').textContent=b.dataset.cap;$('#gallery-say').textContent=b.dataset.say;$('#gallery-pos').textContent=`Sample photo ${at+1} of ${list.length}`;
+ box.querySelectorAll('[data-go]').forEach(g=>g.hidden=list.length<2)};
+grid.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;list=[...grid.querySelectorAll('li:not([hidden]) button')];show(list.indexOf(b));box.showModal()});
+box.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)show(at+ +g.dataset.go);else if(e.target===box||e.target.closest('[data-shut]'))box.close()});
+box.addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();show(at+d)}});
+addEventListener('hashchange',()=>box.open&&box.close());
+}</script>
+</main>
+<main class="page" data-page="about" hidden>
+<style>
+[data-page=about] .hero{padding:0;overflow:clip}
+[data-page=about] .hero .in{position:relative;padding-bottom:78px}
+[data-page=about] .hero img{width:calc(100% + 2*var(--gut));max-width:none;margin-inline:calc(-1*var(--gut));aspect-ratio:7/9;object-fit:cover;object-position:50% 45%}
+[data-page=about] .hero h1{position:absolute;left:29%;top:22px;font-size:clamp(54px,16.5vw,120px);line-height:.95}
+[data-page=about] .hero h1 span{display:block}
+[data-page=about] .hero .say{padding-top:28px}[data-page=about] .hero .lead{margin-top:0}
+[data-page=about] .story{display:grid;gap:28px 64px}
+[data-page=about] .story p+p{margin-top:16px}
+[data-page=about] .fill{border:3px dashed var(--leaf);padding:24px;align-self:start}
+[data-page=about] .work{display:grid;gap:36px 64px;align-items:start}
+[data-page=about] .work figure{aspect-ratio:4/5}
+[data-page=about] .work li{margin-top:28px}[data-page=about] .work li p{margin-top:6px}
+[data-page=about] .mood{display:grid;gap:30px 56px;margin-top:32px;align-items:start}
+[data-page=about] .asks{display:grid;gap:26px}[data-page=about] legend{font-weight:700;margin-bottom:10px;font-size:19px}
+[data-page=about] .look{display:grid;gap:22px}
+[data-page=about] .look figure{background:var(--petal);width:min(100%,400px);aspect-ratio:10/11}
+[data-page=about] .look svg{display:block;width:100%;height:100%}
+[data-page=about] .look h3{font-size:clamp(28px,3.2vw,40px)}[data-page=about] .look p{margin-top:10px}
+[data-page=about] .review{font:900 clamp(40px,7.4vw,96px)/1.02 var(--disp);max-width:13ch;text-wrap:balance}
+[data-page=about] .towns{font:900 clamp(31px,5.6vw,72px)/1.16 var(--disp);color:var(--ink);margin-block:20px 24px;max-width:none}
+@media(min-width:860px){
+[data-page=about] .hero .in{min-height:clamp(760px,74vw,940px);display:grid;grid-template-columns:54% 1fr;align-items:end;padding-bottom:110px}
+[data-page=about] .hero img{position:absolute;width:calc(54% + max(0px,(100vw - 1240px)/2));height:100%;left:calc(-1*max(0px,(100vw - 1240px)/2));top:0;margin:0;aspect-ratio:auto;object-position:50% 62%}
+[data-page=about] .hero h1{left:24%;top:clamp(26px,3vw,44px);font-size:clamp(100px,11.4vw,150px);line-height:.9}
+[data-page=about] .hero h1 span+span{margin-left:1.35em}
+[data-page=about] .hero .say{grid-column:2;padding:0 0 0 48px}
+[data-page=about] .story{grid-template-columns:1.2fr 1fr}
+[data-page=about] .work{grid-template-columns:5fr 6fr}[data-page=about] .work figure{position:sticky;top:104px}
+[data-page=about] .mood{grid-template-columns:1fr 1.05fr}}
+</style>
+<section class="band open hero pist"><div class="in open-ish">
+<img src="photos/portrait.jpg" alt="Bethany smiling on a cream sofa in a sage green floral dress">
+<h1><span>Hi, I’m </span><span>Bethany</span></h1>
+<div class="say"><p class="lead">I do wedding hair, and makeup to go with it, for brides and their people in Ontario. I love pastels and all things girly, so if your mood board is mostly bows, we’ll get along.</p>
+<div class="acts"><a class="btn" href="#inquire">Ask about your date</a><a class="link" href="#gallery">See the gallery</a></div></div>
+</div></section>
+
+<section class="band milk scal"><div class="in story">
+<div><h2>This is my first year doing weddings on my own</h2>
+<p class="lead" style="margin-top:22px">I’d rather tell you that up front than have you wonder. It’s why some of the gallery is still waiting for photos, and why the trial matters so much: you see my work on your own hair before the day.</p>
+<p>Ask me anything you’d ask someone who’s been at it for years. If I don’t know, I’ll say so.</p></div>
+<div class="fill"><h3>Bethany’s story goes here</h3>
+<p style="margin-top:10px">How she got started, where she trained, and what she loves about wedding mornings. Two short paragraphs in her own words is plenty.</p>
+<p>One small, real detail makes a good ending: a favourite flower, a getting-ready song, or the first hair she ever practised on.</p></div>
+</div></section>
+
+<section class="band pink scal"><div class="in work">
+<figure class="lace"><img src="photos/kit.jpg" alt="Hand setting out makeup on a cream chair" loading="lazy" style="object-position:40% 70%"></figure>
+<div><h2>What I’m like on a wedding morning</h2>
+<ul>
+<li><h3>I like to be early</h3><p>Tools take time to heat and pins need sorting. I’d like that done before the first person sits down.</p></li>
+<li><h3>You won’t go last</h3><p>I put the bride near the end but leave someone after her. If anything runs late, it doesn’t come out of your time.</p></li>
+<li><h3>I check the back</h3><p>Guests look at the back of your hair for the whole ceremony. I’ll show you with a mirror and a phone photo before I spray it.</p></li>
+<li><h3>I match your mood</h3><p>Some rooms are loud and some brides want quiet. Tell me which one you are, and I’ll follow your lead.</p></li>
+<li><h3>Someone learns the veil</h3><p>Before I pack up, I show one person how the comb slides out, so it comes off after photos without taking the style with it.</p></li>
+</ul>
+<div class="acts"><a class="link" href="#morning">Plan your morning</a></div></div>
+</div></section>
+
+<section class="band blush scal"><div class="in">
+<h2>Find your hair mood</h2>
+<p class="lead" style="margin-top:16px">Dress her up like you. I’ll suggest a style to bring to your trial, and tell you why.</p>
+<div class="mood"><form class="asks" id="about-form">
+<fieldset><legend>Your neckline</legend><div class="chips">
+<label><input type="radio" name="about-neck" id="about-n1" value="sweet" checked><span>Strapless</span></label><label><input type="radio" name="about-neck" id="about-n2" value="vee"><span>V-neck</span></label><label><input type="radio" name="about-neck" id="about-n3" value="off"><span>Off the shoulder</span></label><label><input type="radio" name="about-neck" id="about-n4" value="high"><span>High neck</span></label></div></fieldset>
+<fieldset><legend>Your veil</legend><div class="chips">
+<label><input type="radio" name="about-veil" id="about-v1" value="long" checked><span>Long</span></label><label><input type="radio" name="about-veil" id="about-v2" value="short"><span>Short</span></label><label><input type="radio" name="about-veil" id="about-v3" value="flowers"><span>Flowers instead</span></label><label><input type="radio" name="about-veil" id="about-v4" value="none"><span>Nothing at all</span></label></div></fieldset>
+<fieldset><legend>Your vibe</legend><div class="chips">
+<label><input type="radio" name="about-vibe" id="about-m1" value="soft" checked><span>Soft and romantic</span></label><label><input type="radio" name="about-vibe" id="about-m2" value="clean"><span>Clean and classic</span></label><label><input type="radio" name="about-vibe" id="about-m3" value="loose"><span>Loose and boho</span></label><label><input type="radio" name="about-vibe" id="about-m4" value="girly"><span>Bows, obviously</span></label></div></fieldset>
+</form>
+<div class="look"><figure class="lace"><svg viewBox="0 0 400 440" aria-hidden="true">
+<g fill="#fff" opacity=".8"><path data-veil="long" d="M200 72C120 72 84 220 26 440H374C316 220 280 72 200 72Z"/><path data-veil="short" d="M200 72C120 72 100 200 66 330q17 14 33 0t34 0 33 0 34 0 34 0 33 0 34 0 33 0C300 200 280 72 200 72Z"/></g>
+<path fill="#f6c9b4" d="M178 235V285C172 318 110 322 84 345 62 365 56 410 52 440H348C344 410 338 365 316 345 290 322 228 318 222 285V235Z"/>
+<g fill="#fffafb" stroke="#8fb278" stroke-width="3"><path data-neck="sweet" d="M88 398C120 366 172 366 200 394 228 366 280 366 312 398L318 444H82Z"/><path data-neck="vee" d="M122 325 200 418 278 325 302 336C300 380 312 410 316 444H84C88 410 100 380 98 336Z"/><path data-neck="off" d="M57 378C110 366 150 388 200 390 250 388 290 366 343 378L350 426C330 420 318 420 314 420L318 444H82L86 420C74 420 62 422 50 426Z"/><path data-neck="high" d="M176 258Q200 268 224 258V288C234 316 290 322 316 345 338 365 344 420 350 444H50C56 420 62 365 84 345 110 322 166 316 176 288Z"/></g>
+<g fill="none" stroke="#8fb278" stroke-width="4" stroke-linecap="round" stroke-dasharray="0 13" data-neck="high"><path d="M178 277Q200 286 222 277M150 322Q200 342 250 322M116 344Q200 378 284 344"/></g>
+<g fill="#b3153f"><g data-hair="half down"><path d="M200 88C120 88 124 165 125 212 126 252 92 284 108 340 98 366 120 398 146 384 164 372 158 348 160 250H240C242 348 236 372 254 384 280 398 302 366 292 340 308 284 274 252 275 212 276 165 280 88 200 88Z"/><path fill="none" stroke="#7f0c2b" stroke-width="3" stroke-linecap="round" d="M134 250C112 292 142 310 124 364M150 270C136 304 154 324 140 372M266 250C288 292 258 310 276 364M250 270C264 304 246 324 260 372"/></g>
+<path data-hair="bun high braid" d="M200 90C130 90 126 160 130 205 134 232 148 244 162 252H238C252 244 266 232 270 205 274 160 270 90 200 90Z"/>
+<g data-hair="bun"><circle cx="270" cy="246" r="35"/><path fill="none" stroke="#7f0c2b" stroke-width="3" stroke-linecap="round" d="M270 248c-3-6 5-11 10-6 8 7 2 19-11 17-15-2-18-21-5-28 16-8 34 4 30 21"/></g>
+<g data-hair="high"><circle cx="200" cy="62" r="38"/><path fill="none" stroke="#7f0c2b" stroke-width="3" stroke-linecap="round" d="M200 64c-3-6 5-11 10-6 8 7 2 19-11 17-15-2-18-21-5-28 16-8 34 4 30 21"/></g>
+<g data-hair="braid" stroke="#7f0c2b" stroke-width="3"><path d="M262 236C228 238 236 268 264 278 294 262 290 238 262 236ZM264 266C228 266 238 298 267 308 298 292 292 268 264 266ZM267 296C234 296 242 326 269 336 298 320 294 298 267 296ZM269 324C240 324 246 350 271 360 296 346 292 326 269 324ZM271 350C250 350 254 368 272 376 290 366 290 350 271 350ZM272 376C254 392 260 410 272 416 286 410 290 392 272 376Z"/></g></g>
+<ellipse cx="200" cy="184" rx="57" ry="70" fill="#f9d5c4"/>
+<path fill="#b3153f" d="M200 98C150 98 132 140 137 208 148 172 180 160 200 116 220 160 252 172 263 208 268 140 250 98 200 98Z"/>
+<g fill="none" stroke="#1f3a2c" stroke-width="3.5" stroke-linecap="round"><path d="M164 192q11 9 22 0M214 192q11 9 22 0"/><path stroke="#b3153f" d="M187 223q13 11 26 0"/></g><g fill="#f5a5b8" opacity=".7"><circle cx="160" cy="210" r="10"/><circle cx="240" cy="210" r="10"/></g>
+<g data-veil="flowers"><g fill="#fffafb"><circle cx="147" cy="142" r="13"/><circle cx="168" cy="119" r="15"/><circle cx="194" cy="104" r="12"/></g><g fill="#8fb278"><circle cx="147" cy="142" r="5"/><circle cx="168" cy="119" r="6"/><circle cx="194" cy="104" r="5"/></g></g>
+<path id="about-bow" fill="#d5e6c3" stroke="#1f3a2c" stroke-width="3" stroke-linejoin="round" d="M200 98C180 70 150 72 154 96 157 118 184 116 200 98 220 70 250 72 246 96 243 118 216 116 200 98ZM196 102 178 136 192 132ZM204 102 222 136 208 132Z"/>
+</svg></figure>
+<div aria-live="polite" aria-atomic="true"><h3 id="about-style"></h3><p id="about-why"></p><p id="about-pin"></p></div>
+<div class="acts" style="margin-top:0"><a class="btn" href="#inquire">Tell me about your day</a><a class="link" href="#gallery">Find it in the gallery</a></div></div></div>
+</div></section>
+
+<section class="band deep scal"><div class="in">
+<h2 class="review">A bride’s review goes here</h2>
+<p class="lead" style="margin-top:24px">Her first name, the month she married and the town. Until my first brides have had their day, this space stays empty.</p>
+</div></section>
+
+<section class="band pist scal"><div class="in">
+<h2>Where I’ll come to you</h2>
+<p class="towns">Town name, Ontario, and around it: Town name, Town name, Town name, Town name</p>
+<p class="lead">I bring everything to your house, hotel or venue. All I need is a chair, an outlet and a window if there is one. Travel is included within 00 km, and it’s $0.00 per km after that.</p>
+<p style="margin-top:12px">Somewhere further out? Send me the venue name and I’ll tell you if I can make the morning work.</p>
+<div class="acts"><a class="btn" href="#inquire">Ask about your venue</a></div>
+</div></section>
+<script>{
+const root=document.querySelector('[data-page=about]'),form=root.querySelector('form'),$=s=>root.querySelector(s);
+/* drawing, style name, why it suits this neckline and vibe */
+const M={
+sweet:{soft:['down','Long, brushed-out waves','A strapless dress leaves your shoulders bare, and loose waves soften all that open space.'],clean:['bun','A smooth low chignon','Strapless and sleek is a simple pairing. It shows your collarbones and leaves room for earrings.'],loose:['half','Half up with small braids','Braids drawn back from your temples add texture up top, and the length still falls over your shoulders.'],girly:['half','Half up with a big bow','A plain strapless neckline can take a bow. Let the bow be the one loud thing.',1]},
+vee:{soft:['bun','A loose low bun with face-framing pieces','A V draws the eye down, and soft pieces around your face bring it back up.'],clean:['bun','A centre part and a low, smooth bun','The straight part lines up with the point of the V, so the whole look reads as one clean line.'],loose:['down','Undone waves with one hidden braid','Waves echo the easy shape of a V-neck. The little braid keeps the front off your face.'],girly:['high','A high bun with a ribbon bow','Lifting the hair up makes a V look longer, and a bow at the top keeps it playful.',1]},
+off:{soft:['half','Half up with a soft twist','You keep some length around bare shoulders while the twist clears the neckline.'],clean:['bun','A polished low bun','An off the shoulder neckline is the detail here. Hair pinned low keeps it in full view.'],loose:['braid','A pulled-out side braid','The braid falls over one shoulder and balances the wide, straight neckline.'],girly:['half','Half up curls with a bow','Curls fill the space above a wide neckline, and the bow holds the top section back.',1]},
+high:{soft:['bun','A textured low bun','A high neck needs the hair off it. Loose texture stops the two together feeling stiff.'],clean:['bun','A sleek, low chignon','With nothing touching the collar, the lace or buttons get all the attention.'],loose:['bun','A braided low bun','You get the boho texture, pinned up where it won’t catch on the collar.'],girly:['high','A high bun with a bow','Hair right up off the collar shows your neck, and the bow keeps it from looking formal.',1]}};
+const up=h=>h==='bun'||h==='high'||h==='braid'?'up':h;
+const V={long:{up:'For your long veil, the comb goes in firmly above the pinned hair, so the weight has something to hang from.',half:'For your long veil, the comb slides in under the pinned section. I’d add a hidden anchor braid for the weight.',down:'A long veil is heavy for loose hair, so I’d build a small hidden braid at the crown to hold the comb.'},
+short:{up:'A short veil is light. It can sit high for volume or low to show the top of the style.',half:'A short veil tucks in right at the pinned section and comes out easily before dinner.',down:'A short veil is light enough for loose hair, with a little backcombing under the comb.'},
+flowers:{up:'Fresh flowers go in last, pinned into the hair in small pieces. Ask your florist for a few spare stems.',half:'Tuck small flowers along the pinned section. Ask your florist for a few spare stems.',down:'Keep the flowers small and to one side, where hidden pins can hold them in loose hair.'},
+none:{up:'With no veil, the back is on show all day, so bring photos that show it from behind.',half:'With no veil, we can put all the detail where the top section is pinned.',down:'With no veil to anchor, you can change your part or tuck one side back on the day.'}};
+const draw=()=>{const f=n=>form.querySelector(`[name=about-${n}]:checked`).value,n=f('neck'),v=f('veil'),[h,name,why,bow]=M[n][f('vibe')];
+ for(const [k,x] of [['neck',n],['veil',v],['hair',h]])root.querySelectorAll(`[data-${k}]`).forEach(e=>e.style.display=e.dataset[k].split(' ').includes(x)?'':'none');
+ $('#about-bow').style.display=bow?'':'none';
+ if($('#about-style').textContent!==name)$('#about-style').textContent=name;$('#about-why').textContent=why;$('#about-pin').textContent=V[v][up(h)]};
+form.addEventListener('input',draw);form.addEventListener('change',draw);form.addEventListener('submit',e=>e.preventDefault());addEventListener('page:show',draw);draw();
+}</script>
+</main>
+<main class="page" data-page="morning" hidden>
+<style>
+[data-page=morning] .plan{display:grid;gap:44px clamp(40px,6vw,96px)}
+[data-page=morning] h1{font-size:clamp(44px,5.9vw,80px)}
+[data-page=morning] form{display:grid;grid-template-columns:1fr 1fr;gap:22px 16px;margin-top:34px}
+[data-page=morning] .wide{grid-column:1/-1}
+[data-page=morning] .field{align-content:end}
+[data-page=morning] select{padding-inline:8px 2px}
+[data-page=morning] .step{display:grid;grid-template-columns:48px 1fr 48px}
+[data-page=morning] .step input{text-align:center;border-radius:0;border-inline:0;padding-inline:2px;appearance:textfield;-moz-appearance:textfield;font-weight:700}
+[data-page=morning] .step input::-webkit-inner-spin-button{display:none}
+[data-page=morning] .step button{min-height:50px;border:2px solid var(--leaf);background:var(--pist);font-size:24px;line-height:1;font-weight:600;padding:0}
+[data-page=morning] .step button:first-child{border-radius:4px 0 0 4px}
+[data-page=morning] .step button:last-child{border-radius:0 4px 4px 0}
+[data-page=morning] .step button:hover{background:var(--ink);color:#fff}
+[data-page=morning] .step :focus-visible{position:relative;z-index:1}
+[data-page=morning] form .field :is(input,select){height:52px}
+[data-page=morning] .rib span{white-space:nowrap}
+[data-page=morning] .how{display:grid;gap:14px;align-self:start}
+[data-page=morning] .lab{margin-bottom:8px;padding:0}
+[data-page=morning] .err{color:var(--cherry);font-weight:600;font-size:15px}
+[data-page=morning] .bar{position:sticky;bottom:0;z-index:5;padding:12px var(--gut);background:var(--cherry);color:#fff;font-weight:700;font-size:18px}
+[data-page=morning] .answer{font-size:clamp(40px,5.4vw,72px)}
+[data-page=morning] .answer b{display:block;font-size:1.5em;line-height:.95;font-weight:900}
+[data-page=morning] .answer i{display:block;font-style:normal;font-size:.6em;margin-top:8px}
+[data-page=morning] .sum{margin-top:16px}
+[data-page=morning] .warn{margin-top:20px;background:var(--milk);border-left:8px solid var(--cherry);padding:18px 20px 20px}
+[data-page=morning] .warn p+p{margin-top:10px}
+[data-page=morning] .fixes{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+[data-page=morning] .fixes button{min-height:46px;padding:8px 16px;border:2px solid var(--cherry);border-radius:4px;background:#fff;color:var(--cherry);font-weight:700;text-align:left;line-height:1.3}
+[data-page=morning] .fixes button:hover{background:var(--cherry);color:#fff}
+[data-page=morning] .note{margin-top:14px;font-weight:600}
+[data-page=morning] .hang{margin-top:34px;padding-left:58px}
+[data-page=morning] .bow{display:block;width:210px;max-width:70%;margin:0 auto -7px;position:relative;z-index:2}
+[data-page=morning] .lanes{display:grid;grid-template-columns:1fr 1fr;gap:8px;text-align:center;font-weight:700;padding:26px 0 8px;line-height:1.25}
+[data-page=morning] .rib{position:relative;transition:height .45s}
+[data-page=morning] .rib li{position:absolute;left:0;width:100%;overflow:hidden;background:var(--milk);border-bottom:2px dashed var(--petal);padding:0 16px;display:flex;flex-direction:column;justify-content:center;font-size:16px;line-height:1.18;transition:top .45s,height .45s,left .45s,width .45s}
+[data-page=morning] .rib li.l0{width:calc(50% - 4px)}
+[data-page=morning] .rib li.l1{width:calc(50% - 4px);left:calc(50% + 4px)}
+[data-page=morning] .rib li:is(.l0,.l1){padding:0 10px}
+[data-page=morning] .rib li span{font-size:14.5px}
+[data-page=morning] .rib li.row{flex-direction:row;justify-content:space-between;align-items:center;gap:10px}
+[data-page=morning] .rib .alt{background:var(--pist)}
+[data-page=morning] .rib .soft{background:var(--blush)}
+[data-page=morning] .rib .leafy{background:var(--leaf)}
+[data-page=morning] .rib .bride,[data-page=morning] .rib .cer{background:var(--cherry);color:#fff}
+[data-page=morning] .rib .bride b{font:900 25px/1.1 var(--disp)}
+[data-page=morning] .rib .cer{clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 44px),0 100%);border:0;justify-content:flex-start;padding-top:16px;text-align:center}
+[data-page=morning] .rib .cer b{font:900 25px/1.1 var(--disp)}
+[data-page=morning] .tick{position:absolute;left:-58px;width:54px;font-size:14.5px;font-weight:600;line-height:1;transform:translateY(-50%);white-space:nowrap}
+[data-page=morning] .tick::after{content:"";position:absolute;right:0;top:50%;width:9px;height:2px;background:var(--cherry)}
+[data-page=morning] textarea.fall{width:100%;min-height:240px;margin-top:8px;padding:14px;border:2px solid var(--leaf);border-radius:4px;background:#fff}
+[data-page=morning] .ready{display:grid;gap:40px clamp(36px,6vw,90px)}
+[data-page=morning] .ready figure{aspect-ratio:4/5;max-height:760px;width:100%}
+[data-page=morning] .ready .grp{display:grid;gap:10px 32px;padding-block:26px;border-top:3px solid var(--leaf)}
+[data-page=morning] .ready .grp:first-of-type{margin-top:34px}
+[data-page=morning] .ready li+li{margin-top:12px}
+@media(min-width:700px){[data-page=morning] .ready .grp{grid-template-columns:150px 1fr}}
+@media(min-width:960px){
+[data-page=morning] .plan{grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);align-items:start;grid-template-rows:auto 1fr}
+[data-page=morning] #morning-result{grid-column:2;grid-row:1/3}
+[data-page=morning] .bar{display:none}
+[data-page=morning] .ready{grid-template-columns:.8fr 1.2fr;align-items:start}
+}
+@media(min-width:960px) and (min-height:720px){[data-page=morning] .ready figure{position:sticky;top:110px}}
+</style>
+
+<section class="band pink open">
+<div class="in open-ish plan">
+  <div>
+    <h1>Plan your wedding morning</h1>
+    <p class="lead">Tell me when the ceremony is and who needs a chair. I’ll work backwards and show you when the morning starts.</p>
+    <form id="morning-form" novalidate>
+      <div class="field"><label for="morning-time">Ceremony time</label><input type="time" id="morning-time" value="15:00" aria-describedby="morning-err"></div>
+      <div class="field"><label for="morning-photos">Photos start</label><select id="morning-photos">
+        <option value="60">1 hour before</option><option value="90">1½ hours before</option><option value="120" selected>2 hours before</option><option value="150">2½ hours before</option><option value="180">3 hours before</option><option value="240">4 hours before</option><option value="0">After the ceremony</option></select></div>
+      <p class="err wide" id="morning-err" role="alert" hidden>Please add a ceremony time. The plan shows your last one for now.</p>
+      <div class="field"><label for="morning-maids">Bridesmaids</label><div class="step"><button type="button" aria-label="One fewer bridesmaid">&minus;</button><input type="number" inputmode="numeric" id="morning-maids" value="3" min="0" max="12"><button type="button" aria-label="One more bridesmaid">+</button></div></div>
+      <div class="field"><label for="morning-guests">Mothers and guests</label><div class="step"><button type="button" aria-label="One fewer mother or guest">&minus;</button><input type="number" inputmode="numeric" id="morning-guests" value="1" min="0" max="10"><button type="button" aria-label="One more mother or guest">+</button></div></div>
+      <div class="field"><label for="morning-girls">Flower girls</label><div class="step"><button type="button" aria-label="One fewer flower girl">&minus;</button><input type="number" inputmode="numeric" id="morning-girls" value="1" min="0" max="6"><button type="button" aria-label="One more flower girl">+</button></div></div>
+      <div class="field"><label for="morning-travel">Travel in minutes</label><div class="step" data-step="5"><button type="button" aria-label="Less travel time">&minus;</button><input type="number" inputmode="numeric" id="morning-travel" value="20" min="0" max="180"><button type="button" aria-label="More travel time">+</button></div></div>
+      <fieldset class="wide"><legend class="lab">What everyone is having</legend><div class="chips">
+        <label><input type="radio" name="morning-svc" id="morning-hair" value="hair" checked><span>Hair only</span></label>
+        <label><input type="radio" name="morning-svc" id="morning-both" value="both"><span>Hair and makeup</span></label></div></fieldset>
+      <fieldset class="wide"><legend class="lab">Who’s doing it</legend><div class="chips">
+        <label><input type="radio" name="morning-sty" id="morning-one" value="1" checked><span>Just me</span></label>
+        <label><input type="radio" name="morning-sty" id="morning-two" value="2"><span>Me and a second stylist</span></label></div></fieldset>
+      <p class="small wide">These are sample times. Everyone’s hair is different, so I’ll adjust them with you after your trial. Flower girls are hair only.</p>
+    </form>
+  </div>
+  <div id="morning-result">
+    <h2 class="answer" id="morning-answer"></h2>
+    <p class="lead sum" id="morning-sum"></p>
+    <div class="warn" id="morning-warn" hidden></div>
+    <p class="note" id="morning-note" hidden></p>
+    <div class="acts"><button class="btn" type="button" id="morning-copy">Copy schedule</button><a class="link" href="#inquire" id="morning-use">Use this in my enquiry</a></div>
+    <p class="small" id="morning-copied" role="status" style="margin-top:10px"></p>
+    <label class="lab" for="morning-text" id="morning-textlab" hidden>Your schedule, ready to copy</label>
+    <textarea class="fall" id="morning-text" readonly hidden></textarea>
+    <div class="hang">
+      <svg class="bow" viewBox="0 0 210 104" aria-hidden="true"><path fill="#b3153f" d="M98 42C70 4 22-6 8 12c-12 16-8 54 4 64 16 12 60-8 86-28Zm14 0c28-38 76-48 90-30 12 16 8 54-4 64-16 12-60-8-86-28Z"/><path fill="none" stroke="#fde9ee" stroke-width="3" stroke-linecap="round" d="M88 44C68 34 46 32 30 38M122 44c20-10 42-12 58-6M86 50c-14 2-28 8-38 16M124 50c14 2 28 8 38 16"/><path fill="#b3153f" d="m94 56-26 46 18-6 12 8 12-44Zm22 0 26 46-18-6-12 8-12-44Z"/><rect x="88" y="30" width="34" height="34" rx="11" fill="#b3153f" stroke="#fde9ee" stroke-width="3"/></svg>
+      <div class="lanes" id="morning-lanes" hidden><span>With me</span><span>With my second stylist</span></div>
+      <ol class="rib" id="morning-rib" aria-label="Wedding morning schedule"></ol>
+    </div>
+  </div>
+  <div class="how">
+    <h3>Why I plan it this way</h3>
+    <p><strong>You’re second to last.</strong> Your hair stays fresh, and if someone runs late, your time isn’t what gets squeezed.</p>
+    <p><strong>Flower girls go near the end.</strong> Little ones rarely sit still in finished curls for four hours.</p>
+    <p><strong>There’s slack built in.</strong> Buttons, steaming and a lost earring all take longer than you’d think.</p>
+  </div>
+</div>
+<div class="bar" id="morning-bar" role="status"></div>
+</section>
+
+<section class="band pist scal">
+<div class="in ready">
+  <figure class="lace"><img src="photos/kit.jpg" alt="Makeup laid out on a soft cream chair, with a hand reaching in to pick something up" loading="lazy"></figure>
+  <div>
+    <h2>What to have ready</h2>
+    <p class="lead" style="margin-top:18px">A few small things keep the chairs moving. Most of them take five minutes the night before.</p>
+    <div class="grp"><h3>The room</h3><ul>
+      <li><strong>A chair by a window.</strong> Daylight shows colour truthfully. A dining chair or bar stool with a low back lets me reach the back of your head.</li>
+      <li><strong>Two free outlets and a clear table.</strong> Hot tools need their own plugs, away from the kettle and the steamer.</li>
+      <li><strong>A cool room.</strong> A crowded room gets warm quickly, and heat is hard on fresh curls and makeup.</li></ul></div>
+    <div class="grp"><h3>Everyone</h3><ul>
+      <li><strong>A button-up shirt or robe.</strong> Nothing that has to come off over your head once your hair is done.</li>
+      <li><strong>Completely dry hair.</strong> Wash it the day before unless we’ve agreed on something else. Damp hair won’t hold a curl, and drying it uses up chair time.</li>
+      <li><strong>A clean, moisturized face</strong> if you’re having makeup. Put contact lenses in first.</li>
+      <li><strong>Breakfast.</strong> Eat before your turn, and keep water and a straw close by.</li></ul></div>
+    <div class="grp"><h3>For the bride</h3><ul>
+      <li><strong>Your veil, comb, pins and earrings</strong> together in one spot, with the veil already steamed.</li>
+      <li><strong>Your trial photos</strong> and anything you want to change.</li>
+      <li><strong>Lipstick and blotting papers</strong> in a small bag for someone to carry.</li>
+      <li><strong>One person with this schedule</strong> who can call the next name, so it doesn’t have to be you.</li></ul></div>
+  </div>
+</div>
+</section>
+
+<section class="band deep scal"><div class="in">
+  <h2>Send me your date and we’ll sort out the rest</h2>
+  <p class="lead" style="margin-top:18px">Your plan doesn’t need to be final. A date, a place and a rough headcount are enough to start.</p>
+  <div class="acts"><a class="btn" href="#inquire">Ask about your date</a><a class="link" href="#questions">Read common questions</a></div>
+</div></section>
+
+<script>{
+/*PLAN-START*/
+/* ------------------------------------------------------------------
+   BETHANY'S TIMES, IN MINUTES. Samples: change these to match how you work.
+   Each person’s time includes a few minutes to clear up and swap over.
+   ------------------------------------------------------------------ */
+const MINUTES = {
+  bride:     { hair: 90, makeup: 60 },
+  bridesmaid:{ hair: 45, makeup: 45 },
+  guest:     { hair: 45, makeup: 45 },   // mothers and guests
+  flowerGirl:{ hair: 20, makeup: 0 },    // hair only
+  setup: 30,          // arriving, unpacking, heating tools
+  brideBuffer: 20,    // breathing room after the bride’s chair
+  touchUps: 15,
+  getDressed: 30,
+  settle: 15,         // arrive this long before the ceremony
+  minPhotos: 30,      // less than this before leaving: photos happen at the ceremony
+  earliest: 6 * 60,   // warn before 6:00 am
+  longDay: 6 * 60     // warn when one stylist has more chair time than this
+};
+/* o: {ceremony, travel, photos (minutes before, 0 = after), maids, guests, girls, both, stylists}
+   All times are minutes from midnight on the wedding day; negative means the day before. */
+function makePlan(o){
+  const M=MINUTES, C=o.ceremony, len=k=>M[k].hair+(o.both?M[k].makeup:0);
+  const pStart=C-o.photos, homeLeave=C-M.settle-o.travel;
+  const where=!o.photos?'after':homeLeave-pStart>=M.minPhotos?'home':'venue';
+  const leave=where==='venue'?pStart-o.travel:homeLeave;
+  const ready=where==='home'?pStart:leave;                    // everyone dressed by now
+  const dress=ready-M.getDressed, touch=dress-M.touchUps;     // chairs finish at `touch`
+  const party={bridesmaid:o.maids,guest:o.guests,flowerGirl:o.girls};
+  const two=o.stylists===2, kinds=Object.keys(party), bl=len('bride');
+  const list=n=>kinds.flatMap(k=>Array(n[k]).fill(k));
+  const sum=a=>a.reduce((t,k)=>t+len(k),0);
+  let best=null;
+  const consider=c=>{c.start=Math.min(c.a,c.b??c.a);if(!best||c.start>best.start)best=c};
+  // Try each kind of person in the last chair and keep whichever lets the day start latest (ties: a flower girl).
+  for(const last of ['flowerGirl','bridesmaid','guest'].filter(k=>party[k])){
+    const rest={...party,[last]:party[last]-1}, lastStart=touch-len(last);
+    if(!two){const bEnd=lastStart-M.brideBuffer,A=list(rest);consider({last,lastStart,bEnd,A,B:[],a:bEnd-bl-sum(A)});continue}
+    const bEnd=touch-M.brideBuffer,bStart=bEnd-bl;
+    for(let i=0;i<=rest.bridesmaid;i++)for(let j=0;j<=rest.guest;j++)for(let g=0;g<=rest.flowerGirl;g++){
+      const A=list({bridesmaid:i,guest:j,flowerGirl:g});
+      const B=list({bridesmaid:rest.bridesmaid-i,guest:rest.guest-j,flowerGirl:rest.flowerGirl-g}).sort((x,y)=>len(x)-len(y));
+      // Only the last person may start after the bride.
+      const endB=B.length?Math.min(lastStart,bStart+len(B.at(-1))):lastStart;
+      consider({last,lastStart,bEnd,A,B,endB,a:bStart-sum(A),b:endB-sum(B)});
+    }
+  }
+  if(!best){const bEnd=touch-M.brideBuffer;best={last:null,bEnd,A:[],B:[],a:bEnd-bl,start:bEnd-bl}}
+  const lanes=two&&best.last, chairs=[];
+  let t=best.a;for(const k of best.A){chairs.push({kind:k,lane:0,s:t,e:t+=len(k)})}
+  chairs.push({kind:'bride',lane:0,s:best.bEnd-bl,e:best.bEnd});
+  if(best.B.length){t=best.b;for(const k of best.B)chairs.push({kind:k,lane:1,s:t,e:t+=len(k)})}
+  if(best.last)chairs.push({kind:best.last,lane:lanes?1:0,s:best.lastStart,e:touch});
+  chairs.sort((x,y)=>x.s-y.s||x.lane-y.lane);
+  const names={bridesmaid:'Bridesmaid',guest:'Mom or guest',flowerGirl:'Flower girl'},n={};
+  for(const c of chairs){n[c.kind]=(n[c.kind]||0)+1;c.id=c.kind+n[c.kind];c.name=c.kind==='bride'?'You, the bride':names[c.kind]+(party[c.kind]>1?' '+n[c.kind]:'')}
+  const arrive=best.start-M.setup;
+  const after=[{id:'touch',name:'Touch-ups and veil',s:touch,e:dress},{id:'dress',name:'Get dressed',s:dress,e:ready}];
+  if(where==='home')after.push({id:'photos',name:'Photos',s:pStart,e:leave});
+  if(o.travel)after.push({id:'leave',name:'Leave for the ceremony',s:leave,e:leave+o.travel});
+  if(where==='venue')after.push({id:'photos',name:'Photos at the ceremony',s:pStart,e:C-M.settle});
+  after.push({id:'settle',name:'Tuck out of sight',s:C-M.settle,e:C},{id:'cer',name:'Ceremony',s:C,e:C});
+  const load=[0,1].map(l=>chairs.filter(c=>c.lane===l).reduce((t,c)=>t+c.e-c.s,0));
+  return {arrive,lanes:!!lanes,where,ready,dress,touch,chairs,load,after,
+    setup:{id:'setup',name:lanes?'We arrive and set up':'I arrive and set up',s:arrive,e:best.start},
+    buffer:{id:'buffer',name:'A breather',lane:0,s:best.bEnd,e:best.bEnd+M.brideBuffer},
+    people:chairs.length,early:arrive<M.earliest,long:Math.max(...load)>M.longDay};
+}
+const clock=t=>{t=((t%1440)+1440)%1440;const h=Math.floor(t/60);return (h%12||12)+':'+String(t%60).padStart(2,'0')+(h<12?' am':' pm')};
+const dayOf=t=>{const d=Math.floor(t/1440);return d>=0?'':d===-1?'the day before':-d+' days before'};
+const when=t=>clock(t)+(dayOf(t)?' '+dayOf(t):'');
+const span=m=>{const h=Math.floor(m/60),r=m%60;return [h&&h+(h>1?' hours':' hour'),r&&r+' minutes'].filter(Boolean).join(' ')||'0 minutes'};
+/*PLAN-END*/
+
+const root=document.querySelector('[data-page=morning]'),$=i=>root.querySelector('#morning-'+i);
+let lastTime=900,plan,opts;const els=new Map();
+const num=id=>{const e=$(id);return Math.min(+e.max,Math.max(0,Math.round(+e.value)||0))};
+function read(){
+  const m=/^(\d\d):(\d\d)/.exec($('time').value);$('err').hidden=!!m;$('time').setAttribute('aria-invalid',!m);if(m)lastTime=m[1]*60+ +m[2];
+  return {ceremony:lastTime,travel:num('travel'),photos:+$('photos').value,maids:num('maids'),guests:num('guests'),girls:num('girls'),both:$('both').checked,stylists:$('two').checked?2:1};
+}
+function fixes(o,p){
+  // Single changes first; combine only if none of them is enough.
+  const c=[];
+  if(o.stylists===1&&p.people>1)c.push(['Add a second stylist',{stylists:2}]);
+  if(o.both)c.push(['Hair only',{both:false}]);
+  if(p.early&&o.photos>90)c.push(['Photos 1½ hours before',{photos:90}]);
+  const test=([n,x])=>({n,x,p:makePlan({...o,...x})}), good=f=>!f.p.early&&!f.p.long;
+  let r=c.map(test),ok=r.filter(good);
+  if(!ok.length&&c.length>1)for(const s of [c.slice(0,2),c]){const f=test([s.map((v,i)=>i?v[0][0].toLowerCase()+v[0].slice(1):v[0]).join(' and '),Object.assign({},...s.map(v=>v[1]))]);if(good(f)){ok=[f];break}}
+  return ok.slice(0,3);
+}
+function textOf(){
+  const p=plan,o=opts,rows=[p.setup,...p.chairs,p.buffer,...p.after].sort((a,b)=>a.s-b.s);
+  return ['Wedding morning plan',`Ceremony at ${clock(o.ceremony)}, ${o.both?'hair and makeup':'hair only'}, ${p.people} ${p.people>1?'people':'person'}, ${p.lanes?'two stylists':'one stylist'}`,'',
+    ...rows.map(r=>when(r.s)+(r.e>r.s?' to '+clock(r.e):'')+'  '+r.name.replace('You, the bride','Bride').replace(/^(I|We) arrive and set up/,p.lanes?'Stylists arrive and set up':'Bethany arrives and sets up')+(p.lanes&&r.lane!=null?r.lane?' (second stylist)':' (Bethany)':'')),
+    '','Sample times, to be confirmed with Bethany.'].join('\n');
+}
+function draw(){
+  opts=read();const o=opts,p=plan=makePlan(o),who=p.lanes?"We’d":"I’d";
+  $('answer').innerHTML=`${who} arrive at <b>${clock(p.arrive)}</b>${dayOf(p.arrive)?`<i>${dayOf(p.arrive)}</i>`:''}`;
+  const bar=`${who} arrive at ${when(p.arrive)}`;if($('bar').textContent!==bar)$('bar').textContent=bar;
+  const b=p.chairs.find(c=>c.kind==='bride');
+  $('sum').textContent=`You’re in the chair at ${when(b.s)} and finished by ${when(b.e)}. That leaves ${span(p.dress-b.e)} before you get dressed.`;
+  const w=[];
+  if(p.early)w.push(dayOf(p.arrive)?`This plan would start ${dayOf(p.arrive)}, so it can’t work as it is.`:`Honestly, ${clock(p.arrive)} is too early. Everyone will be tired before the ceremony starts.`);
+  if(p.long)w.push(p.lanes?`This is a very big party, even for two. One of us would have ${span(Math.max(...p.load))} of chair time, nearly back to back.`:`This party is too large for one stylist. It’s ${span(p.load[0])} of chair time, nearly back to back.`);
+  const box=$('warn');box.hidden=!w.length;box.replaceChildren();
+  if(w.length){
+    const f=fixes(o,p),add=t=>{const e=document.createElement('p');e.textContent=t;box.append(e)};w.forEach(add);
+    add(f.length?'Here’s what would fix it:':'The simplest fix is fewer people in the chairs, or a later ceremony. Some guests may be happy doing their own hair, or booking a salon nearby.');
+    if(f.length){const d=document.createElement('div');d.className='fixes';for(const x of f){const e=document.createElement('button');e.type='button';e.textContent=`${x.n}: start at ${clock(x.p.arrive)}`;
+      e.onclick=()=>{if(x.x.stylists)$('two').checked=true;if(x.x.both===false)$('hair').checked=true;if(x.x.photos)$('photos').value=x.x.photos;draw();$('answer').tabIndex=-1;$('answer').focus({preventScroll:true})};d.append(e)}box.append(d)}
+  }
+  const notes=[];
+  if(p.where==='venue')notes.push("There isn’t room for photos before you leave, so I’ve put them at the ceremony.");
+  if(o.stylists===2&&!p.lanes)notes.push("It’s only you in the chair, so one stylist is plenty.");
+  $('note').hidden=!notes.length;$('note').textContent=notes.join(' ');
+  $('lanes').hidden=!p.lanes;
+  ribbon(p);
+  $('copied').textContent='';$('text').hidden=$('textlab').hidden=true;
+}
+const K=2.2; // pixels per minute on the ribbon
+function ribbon(p){
+  const y0=p.arrive,rows=[],pts=[[y0,0],[p.touch,(p.touch-y0)*K]];let y=pts[1][1];
+  const put=(r,cls,top,h)=>rows.push({...r,cls,top,h});
+  put(p.setup,'soft',0,(p.setup.e-y0)*K);
+  const count=[0,0];
+  for(const c of p.chairs)put(c,(c.kind==='bride'?'bride':count[c.lane]++%2?'alt':'')+(p.lanes?' l'+c.lane:''),(c.s-y0)*K,(c.e-c.s)*K);
+  put(p.buffer,'soft'+(p.lanes?' l0':''),(p.buffer.s-y0)*K,(p.buffer.e-p.buffer.s)*K);
+  const look={touch:'soft',dress:'leafy',photos:'',leave:'alt',settle:'soft',cer:'cer'};
+  for(const a of p.after){const h=a.id==='cer'?136:Math.max(33,(a.e-a.s)*K);put(a,look[a.id],y,h);y+=h;if(a.e>a.s)pts.push([a.e,a.id==='cer'?y-136:y])}
+  rows.sort((a,b)=>a.s-b.s||a.top-b.top);
+  const rib=$('rib'),seen=new Set();rib.style.height=y+'px';
+  rows.forEach((r,i)=>{
+    let e=els.get(r.id);if(!e){e=document.createElement('li');els.set(r.id,e)}seen.add(r.id);
+    const lane=/ l\d/.test(r.cls);e.className=r.cls+(r.h<60&&!lane?' row':'');
+    e.style.top=r.top+'px';e.style.height=r.h+'px';
+    const bEl=document.createElement('b'),s=document.createElement('span');
+    bEl.textContent=lane&&r.kind==='bride'?'The bride':r.name;s.textContent=r.h<60||lane?clock(r.s):r.e>r.s?`${clock(r.s)} to ${clock(r.e)}`:clock(r.s);
+    e.replaceChildren(bEl,s);if(rib.children[i]!==e)rib.insertBefore(e,rib.children[i]||null);
+  });
+  for(const [k,e] of els)if(!seen.has(k)){e.remove();els.delete(k)}
+  // hour marks down the side, read from the same scale as the ribbon
+  root.querySelectorAll('.tick').forEach(e=>e.remove());
+  const end=pts.at(-1)[0];
+  for(let t=Math.ceil(y0/60)*60;t<=end;t+=60){const i=Math.max(1,pts.findIndex(q=>q[0]>=t)),[a,ya]=pts[i-1],[b,yb]=pts[i];
+    const d=document.createElement('li');d.className='tick';d.setAttribute('aria-hidden','true');d.textContent=clock(t).replace(':00','');
+    d.style.cssText=`top:${ya+(t-a)/(b-a||1)*(yb-ya)}px;left:-58px;width:54px;background:none;border:0;padding:0;overflow:visible;display:block;font-size:14.5px;line-height:1;transition:none`;rib.append(d)}
+}
+$('form').addEventListener('input',draw);$('form').addEventListener('change',e=>{if(e.target.type==='number')e.target.value=num(e.target.id.slice(8));draw()});
+$('form').addEventListener('submit',e=>e.preventDefault());
+root.querySelectorAll('.step').forEach(s=>{const [a,i,b]=s.children,d=+s.dataset.step||1;
+  const go=n=>{i.value=num(i.id.slice(8))+n;i.value=num(i.id.slice(8));draw()};a.onclick=()=>go(-d);b.onclick=()=>go(d)});
+$('copy').addEventListener('click',async()=>{
+  const t=textOf();
+  try{await navigator.clipboard.writeText(t);$('copied').textContent='Copied. Paste it into a text or email.'}
+  catch{const a=$('text');a.value=t;a.hidden=$('textlab').hidden=false;a.focus();a.select();$('copied').textContent="Your browser wouldn’t let me copy it. Select the text below and copy it yourself."}
+});
+$('use').addEventListener('click',()=>{ // carries the plan into the enquiry page
+  const set=(id,v,only)=>{const e=document.getElementById('inquire-'+id);if(e&&!(only&&e.value.trim())){e.value=v;e.dispatchEvent(new Event('input',{bubbles:true}))}};
+  const o=opts,c=o.ceremony;set('time',String(Math.floor(c/60)).padStart(2,'0')+':'+String(c%60).padStart(2,'0'));
+  set('hair',plan.people);set('makeup',o.both?plan.people-o.girls:0);set('message',textOf(),true);
+});
+draw();addEventListener('page:show',e=>{if(e.detail==='morning')draw()});
+}</script>
+</main>
+<main class="page" data-page="questions" hidden>
+<style>
+[data-page=questions] .ask{margin-top:clamp(28px,4vw,48px)}
+[data-page=questions] .ask>label{display:block;font-weight:700;font-size:clamp(18px,1.6vw,21px)}
+[data-page=questions] .bar{display:flex;align-items:center;gap:12px;border-bottom:5px solid var(--cherry)}
+[data-page=questions] .bar input{flex:1;width:100%;min-height:72px;padding:6px 0;border:0;border-radius:0;background:none;appearance:none;font:900 clamp(29px,5.4vw,68px)/1.2 var(--disp);color:var(--ink)}
+[data-page=questions] .bar input::placeholder{color:var(--ink2);opacity:.75}
+[data-page=questions] .bar input:focus{outline:0}
+[data-page=questions] .bar:focus-within{border-color:var(--ink)}
+[data-page=questions] .bar input::-webkit-search-cancel-button{display:none}
+[data-page=questions] .clr{min-height:46px;padding:0 10px;border:0;background:none}
+[data-page=questions] .try{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;margin-top:12px}
+[data-page=questions] .try button{min-height:46px;padding:0;border:0;background:none}
+[data-page=questions] .cnt{margin-top:8px;font-weight:600;min-height:1.6em}
+[data-page=questions] .grp{padding-block:clamp(52px,6.5vw,88px)}
+[data-page=questions] .grp .in{display:grid;gap:18px clamp(32px,6vw,90px)}
+[data-page=questions] details{border-bottom:2px dotted var(--leaf)}
+[data-page=questions] .pink details{border-color:var(--cherry)}
+[data-page=questions] summary{display:flex;gap:18px;align-items:center;justify-content:space-between;min-height:64px;padding:16px 0;cursor:pointer;list-style:none;font-weight:700;font-size:clamp(19px,1.9vw,24px);line-height:1.25;text-wrap:balance}
+[data-page=questions] summary::-webkit-details-marker{display:none}
+[data-page=questions] summary:hover{color:var(--cherry)}
+[data-page=questions] summary i{flex:none;position:relative;width:30px;height:26px}
+[data-page=questions] summary i::before,[data-page=questions] summary i::after{content:"";position:absolute;left:8px;top:0;width:5px;height:26px;border-radius:3px;background:var(--cherry);transform-origin:50% 3px;transform:rotate(0);transition:transform .25s}
+[data-page=questions] summary i::after{left:15px}
+[data-page=questions] details[open] summary i::before{transform:rotate(32deg)}
+[data-page=questions] details[open] summary i::after{transform:rotate(-32deg)}
+[data-page=questions] .a{padding:2px 48px 26px 0;max-width:64ch}
+[data-page=questions] .a ul{display:grid;gap:8px;padding-left:20px;list-style:disc}
+[data-page=questions] .a li::marker{color:var(--cherry)}
+@media(min-width:860px){[data-page=questions] .grp .in{grid-template-columns:4fr 7fr;align-items:start}
+[data-page=questions] .grp h2{position:sticky;top:112px;font-size:clamp(46px,5.4vw,76px)}
+[data-page=questions] .grp .qs{margin-top:-4px}}
+</style>
+<section class="band open pink"><div class="in open-ish">
+  <h1>Ask me anything</h1>
+  <div class="ask" role="search"><label for="questions-find">I’m wondering about</label>
+    <div class="bar"><input type="search" id="questions-find" placeholder="my veil" autocomplete="off" spellcheck="false" aria-describedby="questions-count"><button type="button" class="clr link" hidden>Clear</button></div>
+    <div class="try"><span>Try</span><button type="button" class="link">curly hair</button><button type="button" class="link">rain</button><button type="button" class="link">extensions</button><button type="button" class="link">kids</button></div>
+    <p class="cnt" id="questions-count" role="status"></p>
+  </div>
+</div></section>
+<section class="band milk scal" id="questions-none" hidden><div class="in">
+  <h2>I haven’t answered that one yet</h2>
+  <p class="lead" style="margin-top:18px">Try a shorter word, like “veil” or “deposit”. Or send me the question and I’ll answer it myself.</p>
+  <div class="acts"><a class="btn" href="#inquire">Send me your question</a><button type="button" class="btn alt" data-all>Show every question</button></div>
+</div></section>
+<section class="band blush scal grp"><div class="in"><h2>Booking</h2><div class="qs">
+<details data-k="early how far ahead months availability saturday"><summary>When should I book my date?<i aria-hidden="true"></i></summary><div class="a"><p>As soon as you have a date and a venue. Six to twelve months ahead is comfortable for most weddings. Saturdays from June to early October fill first, so ask earlier for those. If your wedding is only weeks away, ask anyway, since weekdays and odd dates are often open.</p></div></details>
+<details data-k="bridesmaids group size party number schedule time"><summary>How many people can one stylist do?<i aria-hidden="true"></i></summary><div class="a"><p>Usually a bride plus four or five others in a morning. I allow an hour and a half for the bride and about 45 minutes for each adult, so a bride and four people is four and a half hours in the chair. Past six hours, a second stylist is a kinder plan than a 4 am start.</p></div></details>
+<details data-k="travel fee distance hotel venue parking mileage early start"><summary>What does it cost to have you travel to us?<i aria-hidden="true"></i></summary><div class="a"><p>Sample policy: travel within 00 km of Town name is included, then it’s $000 per kilometre. Parking is added at cost, and starts before 7 am have a $000 fee. You’ll see all of it in your quote before you book.</p></div></details>
+<details data-k="retainer contract refund cancel postpone payment pay policy reschedule"><summary>How do the retainer and cancellations work?<i aria-hidden="true"></i></summary><div class="a"><p>Sample policy: a $000 retainer and a signed contract hold your date, and the rest is due 00 days before the wedding. The retainer isn’t refundable, because I turn other weddings away once you book. If you postpone, it moves to your new date as long as I’m free.</p></div></details>
+</div></div></section>
+<section class="band pist scal grp"><div class="in"><h2>The trial</h2><div class="qs">
+<details data-k="practice test run book timing weeks"><summary>When should I have my trial?<i aria-hidden="true"></i></summary><div class="a"><p>Six to twelve weeks before the wedding. By then you’ll likely have your dress, veil and hairpiece, and your hair will be close to its wedding length and colour. Plan your last colour for one to two weeks before the day, and skip big cuts after the trial.</p></div></details>
+<details data-k="photos inspiration veil hairpiece top neckline pictures"><summary>What should I bring?<i aria-hidden="true"></i></summary><div class="a"><ul><li>Your veil, hairpiece and any extensions</li><li>Three to five photos of hair you love, ideally on someone with your colour and thickness</li><li>One photo of something you don’t want</li><li>A photo of your dress, front and back</li><li>A top in a similar colour and neckline to your dress</li></ul></div></details>
+<details data-k="change mind unhappy different style honest"><summary>What if I don’t love it?<i aria-hidden="true"></i></summary><div class="a"><p>Tell me while you’re in the chair. That’s what a trial is for, and you won’t hurt my feelings. We can change the height, the volume or the pieces around your face, or start again. Then wear it for the rest of the day and tell me what slipped, pinched or fell.</p></div></details>
+</div></div></section>
+<section class="band milk scal grp"><div class="in"><h2>Your hair</h2><div class="qs">
+<details data-k="wash dirty shampoo conditioner night before prep greasy oily"><summary>Should my hair be clean or day-old?<i aria-hidden="true"></i></summary><div class="a"><p>Wash it the night before and let it dry completely. Keep conditioner to the ends and skip oils and serums. If your roots get oily overnight, wash that morning instead and dry it fully. Hair that’s several days old doesn’t hold better, it just gets heavy, and I can add grip with product.</p></div></details>
+<details data-k="thin bob pixie volume flat layers"><summary>Can you work with short or fine hair?<i aria-hidden="true"></i></summary><div class="a"><p>Yes. Short hair suits soft waves, a tucked side, small braids or a low knot once it reaches your collar. Fine hair usually holds best when it’s set, cooled fully and pinned up or half up. Padding or a few clip-ins add shape without looking like extra hair.</p></div></details>
+<details data-k="curls coily afro natural coils kinky 4c braids texture heat straighten"><summary>What about curly or textured hair?<i aria-hidden="true"></i></summary><div class="a"><p>You don’t need to straighten it. Tell me your curl pattern, how you usually wear it and how you feel about heat, and send a photo of it on a normal day. For most curls it helps to arrive washed, detangled and fully dry in your usual products. We’ll settle your exact prep at the trial, and if your hair needs someone with skills I don’t have, I’ll say so early.</p></div></details>
+<details data-k="clip-ins length thickness padding tape hair pieces"><summary>Do I need extensions?<i aria-hidden="true"></i></summary><div class="a"><p>Only if the photo you love has more hair than you do. Clip-ins are the easy choice for one day, because they come out that night. Choose human hair so it can be curled, match it to your ends rather than your roots, and bring it to the trial. Have tape-ins or wefts fitted a week or two before.</p></div></details>
+<details data-k="comb cathedral accessories tiara flowers fresh heavy remove"><summary>How do my veil and hairpiece fit in?<i aria-hidden="true"></i></summary><div class="a"><p>Choose them before the trial if you can, because the style gets built around them. A long or heavy veil needs something solid to hold its comb, like a small braid or a pinned base. If the veil comes off after the ceremony, I’ll place it so it slides out on its own. For fresh flowers, ask your florist for a few wired stems.</p></div></details>
+<details data-k="weather outdoor wind frizz summer sweat hold hairspray tent"><summary>Will it last in heat, rain or humidity?<i aria-hidden="true"></i></summary><div class="a"><p>A pinned style holds best. Loose waves will relax in humid weather, so for a July tent wedding I’d point you to an updo or a half-up style. If you want it down, I’ll set it tighter so it softens into shape. Keep a clear umbrella handy, and use a hair dryer on cool if it gets damp.</p></div></details>
+</div></div></section>
+<section class="band pink scal grp"><div class="in"><h2>The morning</h2><div class="qs">
+<details data-k="robe button shirt clothes strapless bra pyjamas"><summary>What should I wear while I’m getting ready?<i aria-hidden="true"></i></summary><div class="a"><p>Something that buttons or ties at the front, so nothing gets pulled over finished hair. Skip tight necklines and hoods. If your dress steps on from below, great. If it goes over your head, tell me at the trial and I’ll plan for it.</p></div></details>
+<details data-k="behind schedule delay time buffer late start"><summary>What if we’re running late?<i aria-hidden="true"></i></summary><div class="a"><p>I build in about 30 minutes of spare time, and I ask that each person is ready with dry hair when the one before them sits down. If we still fall behind, I simplify a style before I rush you. If the delay means staying past our agreed finish, the sample policy is $000 for each extra half hour.</p></div></details>
+<details data-k="children child kid junior bridesmaid age toddler"><summary>Can you do flower girls and other kids?<i aria-hidden="true"></i></summary><div class="a"><p>Yes. Kids go near the end so there’s less time to undo it. I keep it to about 20 minutes, with a braid, a few curls or a clip they’ve already tried on. A show on a phone and a snack help. For very little ones, a bow from a parent is sometimes the better plan.</p></div></details>
+<details data-k="patch test makeup lash glue latex reaction eczema fragrance nut"><summary>I have allergies or sensitive skin. What should I do?<i aria-hidden="true"></i></summary><div class="a"><p>Tell me when you book, even if it seems small. I can do a patch test at the trial, or at least 48 hours before the day, for makeup, lash glue and hair products. Watch for itching, redness or swelling. If you’ve reacted badly before, check with your doctor and bring products you know are safe.</p></div></details>
+</div></div></section>
+<section class="band deep scal"><div class="in">
+  <h2>Still wondering about something?</h2>
+  <p class="lead" style="margin-top:18px">Send it with your date. A photo of your hair on a normal day helps too.</p>
+  <div class="acts"><a class="btn" href="#inquire">Ask me directly</a><a class="link" href="#services">See the menu</a></div>
+</div></section>
+<script>{
+const root=document.querySelector('[data-page=questions]'),f=root.querySelector('#questions-find'),D=[...root.querySelectorAll('details')],G=[...root.querySelectorAll('.grp')],clr=root.querySelector('.clr');
+const norm=s=>s.toLowerCase().replace(/[\u2018\u2019']/g,''),skip=new Set('a an and the my i im is it to of for in on do does can you your me we what when how should if with about will be have or are'.split(' '));
+const T=D.map(d=>norm(d.textContent+' '+d.dataset.k).split(/[^a-z0-9]+/));
+const stem=w=>w.length>4?w.replace(/(ies|y)$/,'').replace(/(ing|s)$/,''):w.length>3?w.replace(/s$/,''):w;
+let was=false;
+const run=()=>{
+  const raw=norm(f.value).split(/[^a-z0-9]+/).filter(Boolean),w=raw.filter(x=>!skip.has(x)).map(stem),on=w.length>0;let n=0;
+  D.forEach((d,i)=>{const ok=w.every(x=>T[i].some(t=>t.startsWith(x)));d.hidden=!ok;n+=ok});
+  if(on||was)D.forEach(d=>d.open=on&&!d.hidden&&n<4);
+  was=on;
+  G.forEach(g=>g.hidden=!g.querySelector('details:not([hidden])'));
+  root.querySelector('#questions-none').hidden=n>0;
+  clr.hidden=!f.value;
+  root.querySelector('#questions-count').textContent=!on?D.length+' questions answered below':n==1?'1 answer below':n?n+' answers below':'No answers for that yet';
+};
+const set=v=>{f.value=v;f.dispatchEvent(new Event('input',{bubbles:true}))};
+f.addEventListener('input',run);f.addEventListener('change',run);
+root.querySelectorAll('.try button').forEach(b=>b.onclick=()=>set(b.textContent));
+clr.onclick=root.querySelector('[data-all]').onclick=()=>{set('');f.focus()};
+run();
+}</script>
+</main>
+<main class="page" data-page="inquire" hidden>
+<style>
+[data-page=inquire] .desk{display:grid;gap:56px clamp(36px,5vw,72px)}
+[data-page=inquire] .desk>header{max-width:820px}
+[data-page=inquire] .letter{position:relative;background:var(--milk);padding:clamp(26px,5vw,60px) clamp(18px,4.6vw,60px) clamp(34px,5vw,60px);margin-inline:calc(-1*var(--gut) + 8px)}
+[data-page=inquire] .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+[data-page=inquire] .stamp{--r:6px;width:clamp(86px,12vw,128px);aspect-ratio:4/5;transform:rotate(4deg);flex:none}
+[data-page=inquire] .stamp img{object-position:62% 30%;transform:scale(1.5);transform-origin:62% 36%}
+[data-page=inquire] .hi{font-size:clamp(34px,4.6vw,56px);padding-top:10px}
+[data-page=inquire] .say{display:flex;flex-wrap:wrap;gap:20px 12px;margin-top:26px;font-size:clamp(19px,1.8vw,23px);font-weight:500;line-height:1.3}
+[data-page=inquire] .say span{padding-top:13px}
+[data-page=inquire] .pair{display:flex;gap:12px}
+[data-page=inquire] .blank{flex:1 1 190px;display:flex;flex-direction:column}
+[data-page=inquire] .blank.full{flex-basis:100%}
+[data-page=inquire] .blank.num{flex:0 0 146px}
+[data-page=inquire] aside .more{display:none}
+[data-page=inquire] .blank :is(input,select){width:100%;height:50px;padding:6px 8px;border:0;border-bottom:3px solid var(--leaf);border-radius:0;background:var(--blush);color:var(--cherry);font-weight:700;font-size:max(17px,.95em)}
+[data-page=inquire] .blank :is(input,select):hover{border-color:var(--cherry)}
+[data-page=inquire] .blank label{order:2;margin-top:6px;font-size:15px;font-weight:600;color:var(--ink2)}
+[data-page=inquire] .err{order:3;color:var(--cherry);font-size:15px;font-weight:700;line-height:1.35;margin-top:4px}
+[data-page=inquire] [aria-invalid=true]{border-color:var(--cherry)!important;box-shadow:0 3px 0 var(--cherry)}
+[data-page=inquire] fieldset{margin-top:30px}
+[data-page=inquire] legend{font-size:clamp(19px,1.8vw,23px);font-weight:500;margin-bottom:12px;padding:0}
+[data-page=inquire] .msg{margin-top:30px}
+[data-page=inquire] .msg label{font-size:clamp(19px,1.8vw,23px);font-weight:500}
+[data-page=inquire] .msg textarea{min-height:150px;border:0;border-bottom:3px solid var(--leaf);border-radius:0;background:var(--blush);resize:vertical;line-height:1.5}
+[data-page=inquire] .pre{margin-top:18px}
+[data-page=inquire] .panel{background:var(--pist);padding:clamp(24px,4vw,40px);margin-top:34px}
+[data-page=inquire] .panel h2{font-size:clamp(29px,3.4vw,42px)}
+[data-page=inquire] .panel p{margin-top:12px}
+[data-page=inquire] .panel textarea{width:100%;min-height:300px;margin-top:8px;padding:14px;border:2px solid var(--leaf);border-radius:4px;background:#fff;font-size:16px;line-height:1.5}
+[data-page=inquire] .panel .lab{display:block;margin-top:20px}
+[data-page=inquire] aside{display:grid;gap:36px;align-content:start}
+[data-page=inquire] aside .pic{aspect-ratio:4/5}
+[data-page=inquire] aside dl{display:grid;gap:18px;margin-top:18px}
+[data-page=inquire] aside dt{font-weight:700}
+[data-page=inquire] aside dd a{display:inline-flex;align-items:center;min-height:44px}
+[data-page=inquire] .next{display:grid;gap:34px clamp(36px,7vw,110px)}
+[data-page=inquire] .next li{padding-block:24px;border-top:3px solid var(--leaf);display:grid;gap:8px 32px}
+[data-page=inquire] .next li:last-child{border-bottom:3px solid var(--leaf)}
+@media(min-width:700px){
+[data-page=inquire] .letter{margin-inline:0}
+[data-page=inquire] .next li{grid-template-columns:220px 1fr}
+[data-page=inquire] aside{grid-template-columns:1fr 1fr;align-items:center}
+}
+@media(min-width:1000px){
+[data-page=inquire] .desk{grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);align-items:start}
+[data-page=inquire] .desk>header{grid-column:1/-1}
+[data-page=inquire] aside{grid-template-columns:1fr}
+[data-page=inquire] aside .more{display:block}
+[data-page=inquire] .next{grid-template-columns:.7fr 1.3fr}
+}
+</style>
+
+<section class="band pink open">
+<div class="in open-ish desk">
+  <header><h1>Tell me about your wedding</h1>
+  <p class="lead">Fill in what you know and leave the rest. I’ll need your name, your email and the date to check whether I’m free.</p></header>
+
+  <div class="letter">
+    <form id="inquire-form" novalidate>
+      <div class="top"><h2 class="hi">Hi Bethany,</h2><figure class="lace stamp"><img src="photos/portrait.jpg" alt=""></figure></div>
+      <div class="say"><span>I’m</span>
+        <div class="blank"><input id="inquire-name" name="name" autocomplete="name" required><label for="inquire-name">Your name</label></div>
+        <span>and I’m getting married on</span>
+        <div class="blank"><input id="inquire-date" name="wedding_date" type="date" required><label for="inquire-date">Wedding date (a best guess is fine)</label></div>
+        <span>at</span>
+        <div class="blank"><input id="inquire-time" name="ceremony_time" type="time"><label for="inquire-time">Ceremony time, if you know it</label></div>
+        <span>in</span>
+        <div class="blank"><input id="inquire-place" name="venue_or_town"><label for="inquire-place">Venue or town</label></div>
+      </div>
+      <div class="say"><div class="pair"><span>We’d like hair for</span>
+        <div class="blank num"><input id="inquire-hair" name="people_for_hair" type="number" inputmode="numeric" min="0" max="40"><label for="inquire-hair">People for hair</label></div></div>
+        <div class="pair"><span>and makeup for</span>
+        <div class="blank num"><input id="inquire-makeup" name="people_for_makeup" type="number" inputmode="numeric" min="0" max="40"><label for="inquire-makeup">People for makeup</label></div></div>
+      </div>
+      <p class="small" style="margin-top:10px">Count yourself in both if you’re having both.</p>
+      <fieldset><legend>I’m interested in</legend><div class="chips">
+        <label><input type="checkbox" id="inquire-s1" name="services" value="Bridal hair"><span>Bridal hair</span></label>
+        <label><input type="checkbox" id="inquire-s2" name="services" value="Bridal makeup"><span>Bridal makeup</span></label>
+        <label><input type="checkbox" id="inquire-s3" name="services" value="A trial"><span>A trial</span></label>
+        <label><input type="checkbox" id="inquire-s4" name="services" value="Bridesmaids"><span>Bridesmaids</span></label>
+        <label><input type="checkbox" id="inquire-s5" name="services" value="Mothers and guests"><span>Mothers and guests</span></label>
+        <label><input type="checkbox" id="inquire-s6" name="services" value="Flower girls"><span>Flower girls</span></label>
+      </div></fieldset>
+      <div class="say"><span>You can write back to me at</span>
+        <div class="blank" style="flex-basis:250px"><input id="inquire-email" name="email" type="email" autocomplete="email" required><label for="inquire-email">Email</label></div>
+        <span>or call me at</span>
+        <div class="blank"><input id="inquire-phone" name="phone" type="tel" autocomplete="tel"><label for="inquire-phone">Phone (optional)</label></div>
+      </div>
+      <div class="say"><span>I found you through</span>
+        <div class="blank"><select id="inquire-found" name="found_through"><option value="">Choose one</option><option>Instagram</option><option>A friend or family member</option><option>My photographer or planner</option><option>My venue</option><option>A web search</option><option>Somewhere else</option></select><label for="inquire-found">Where you found me</label></div>
+      </div>
+      <div class="field msg"><label for="inquire-message">And one more thing</label><textarea id="inquire-message" name="message" rows="5" aria-describedby="inquire-hint"></textarea><p class="small" id="inquire-hint">Your hair length and texture, the look you love, a veil, allergies, anything you’re unsure about.</p></div>
+      <div class="acts"><button class="btn" id="inquire-go">Write up my enquiry</button></div>
+      <p class="small pre" id="inquire-pre">This is a preview, so the form doesn’t send yet. The button gives you a tidy copy of your enquiry instead.</p>
+    </form>
+    <div class="panel" id="inquire-panel" hidden>
+      <h2 id="inquire-ptitle" tabindex="-1"></h2><p id="inquire-ptext"></p>
+      <div id="inquire-copybox"><label class="lab" for="inquire-out">Your enquiry</label><textarea id="inquire-out" readonly></textarea>
+      <div class="acts" style="margin-top:16px"><button type="button" class="btn" id="inquire-copy">Copy my enquiry</button></div>
+      <p class="small" id="inquire-copied" role="status"></p></div>
+    </div>
+  </div>
+
+  <aside>
+    <figure class="lace pic"><img src="photos/vanity.jpg" alt="A hand with a gold bracelet beside a pink vase of soft wildflowers, a compact and lipstick"></figure>
+    <div><h3>Rather write to me directly?</h3>
+      <dl><div><dt>Email</dt><dd><a class="link" href="mailto:hello@example.com">hello@example.com</a></dd></div>
+      <div><dt>Phone or text</dt><dd>000-000-0000</dd></div>
+      <div><dt>Based in</dt><dd>Town name, Ontario</dd></div>
+      <div><dt>When I’ll reply</dt><dd>Within 00 days. If a wedding weekend gets in the way, it may take 00.</dd></div></dl></div>
+    <figure class="lace pic more"><img src="photos/updo.jpg" alt="A pearl hair vine being pinned into a dark, curly updo" loading="lazy"></figure>
+  </aside>
+</div>
+</section>
+
+<section class="band pist scal"><div class="in next">
+  <div><h2>What happens next</h2><p class="lead" style="margin-top:18px">Asking about a date doesn’t commit you to anything.</p>
+  <div class="acts"><a class="link" href="#morning">Plan your wedding morning</a></div></div>
+  <ol>
+    <li><h3>I check your date</h3><p>I’ll tell you whether I’m free. If I am, you’ll get a price for your group and any travel.</p></li>
+    <li><h3>We talk it through</h3><p>Send me photos of hair you love and one of your own hair on an ordinary day. The second one helps me most.</p></li>
+    <li><h3>You hold the date</h3><p>A signed agreement and a $000 retainer save your day. Until both are done, the date stays open to others.</p></li>
+    <li><h3>We book your trial</h3><p>Six to twelve weeks before the wedding works well. By then you’ll usually have your dress, veil and earrings chosen.</p></li>
+  </ol>
+</div></section>
+
+<script>{
+/* ------------------------------------------------------------------
+   TO MAKE THIS FORM SEND: paste your form service’s address between the quotes.
+   While it’s empty, nothing is sent and the page says so.
+   ------------------------------------------------------------------ */
+const FORM_ENDPOINT = "";
+
+const root=document.querySelector('[data-page=inquire]'),$=i=>root.querySelector('#inquire-'+i),form=$('form'),go=$('go');
+const label=FORM_ENDPOINT?'Send my enquiry':'Write up my enquiry';go.textContent=label;$('pre').hidden=!!FORM_ENDPOINT;
+const today=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
+const count=e=>e.validity.badInput||(e.value!==''&&(!Number.isInteger(+e.value)||+e.value<0||+e.value>40))?'Use a whole number from 0 to 40.':'';
+const checks={
+  name:e=>e.value.trim()?'':"Please add your name so I know who I’m writing to.",
+  date:e=>e.validity.badInput?"That date isn’t complete.":!e.value?'Please add a date. A best guess is fine.':e.value<today()?'That date has passed. Check the year?':'',
+  time:e=>e.validity.badInput?"That time isn’t complete. You can also leave it empty.":'',
+  hair:count,makeup:count,
+  email:e=>!e.value.trim()?'Please add your email so I can write back.':/^[^\s@]+@[^\s@]+\.[^\s@.]{2,}$/.test(e.value.trim())?'':'That email looks unfinished. It should look like name@example.com.',
+  phone:e=>{const n=e.value.replace(/\D/g,'').length;return !e.value.trim()||(n>=10&&n<=15)?'':'That number looks short. Include the area code, or leave it empty.'}
+};
+function check(id){
+  const e=$(id),m=checks[id](e);let p=$(id+'-err');
+  if(m){if(!p){p=document.createElement('p');p.className='err';p.id='inquire-'+id+'-err';e.parentNode.append(p)}p.textContent=m;e.setAttribute('aria-invalid','true');e.setAttribute('aria-describedby',p.id)}
+  else{p?.remove();e.removeAttribute('aria-invalid');e.removeAttribute('aria-describedby')}
+  return !m;
+}
+for(const id in checks){$(id).addEventListener('blur',e=>{if(e.target.value||$(id+'-err'))check(id)});$(id).addEventListener('input',()=>{if($(id+'-err'))check(id)})}
+let busy=false;
+form.addEventListener('input',()=>{if(!busy)$('panel').hidden=true}); // the written-up copy would be out of date
+function compose(){
+  const v=i=>$(i).value.trim(),out=['Hi Bethany,',''];
+  const [y,m,d]=v('date').split('-').map(Number),day=new Date(y,m-1,d).toLocaleDateString('en-CA',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+  let at='';if(v('time')){const [h,n]=v('time').split(':');at=` at ${h%12||12}:${n} ${h<12?'am':'pm'}`}
+  out.push(`I’m ${v('name')} and I’m getting married on ${day}${at}${v('place')?` in ${v('place')}`:''}.`,'');
+  const add=(k,x)=>x&&out.push(`${k}: ${x}`);
+  add('People for hair',v('hair'));add('People for makeup',v('makeup'));
+  add('Interested in',[...form.querySelectorAll('[name=services]:checked')].map(e=>e.value).join(', '));
+  add('Email',v('email'));add('Phone',v('phone'));add('Found you through',v('found'));
+  if(v('message'))out.push('',v('message'));
+  out.push('',v('name'));return out.join('\n');
+}
+function show(title,text,copy){
+  $('ptitle').textContent=title;$('ptext').textContent=text;$('copybox').hidden=!copy;$('copied').textContent='';
+  if(copy)$('out').value=compose();
+  $('panel').hidden=false;$('ptitle').focus();
+}
+form.addEventListener('submit',async ev=>{
+  ev.preventDefault();if(busy)return;
+  const bad=Object.keys(checks).filter(id=>!check(id));
+  if(bad.length){form.querySelector('[aria-invalid=true]').focus();return}
+  if(!FORM_ENDPOINT){show("Your enquiry is written, but it hasn’t been sent","This preview doesn’t send yet, so I haven’t received anything. Copy your enquiry and keep it somewhere safe for now.",true);return}
+  busy=true;go.disabled=true;go.textContent='Sending';
+  try{
+    const r=await fetch(FORM_ENDPOINT,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+    if(!r.ok)throw new Error(r.status);
+    show('Your enquiry is sent',"Thank you. I’ll check your date and write back to the email you gave me.",false);form.reset();
+  }catch{show("That didn’t go through","Your enquiry may not have reached me. Try again in a minute, or copy it and email it to hello@example.com.",true)}
+  busy=false;go.disabled=false;go.textContent=label;
+});
+$('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText($('out').value);$('copied').textContent='Copied.'}
+  catch{$('out').focus();$('out').select();$('copied').textContent="Your browser wouldn’t let me copy it. The text above is selected, so you can copy it yourself."}
+});
+}</script>
+</main>
+
+<footer class="scal"><div class="in"><p class="big" aria-hidden="true">Bethany’s Website</p><div class="row"><p>hello@example.com<br>000-000-0000<br>Town name, Ontario</p><nav aria-label="Footer"><a href="#home">Home</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#morning">Plan your morning</a><a href="#questions">Questions</a><a href="#inquire">Inquire</a></nav></div><p class="small" style="margin-top:26px">Draft site. The name, contact details, prices and photos are placeholders.</p></div></footer>
+<script>{const pages=[...document.querySelectorAll('.page')],names=pages.map(p=>p.dataset.page),links=document.getElementById('site-links'),mb=document.querySelector('.menu-b');
+const menu=o=>{links.classList.toggle('on',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'};mb.onclick=()=>menu(!links.classList.contains('on'));
+addEventListener('keydown',e=>{if(e.key=='Escape'&&links.classList.contains('on')){menu(false);mb.focus()}});
+let was;const show=()=>{const h=location.hash.slice(1),n=names.includes(h)?h:'home';menu(false);if(n==was)return;pages.forEach(p=>p.hidden=p.dataset.page!=n);document.querySelectorAll('.links a,footer nav a').forEach(a=>a.getAttribute('href')=='#'+n?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(was){scrollTo(0,0);const t=pages[names.indexOf(n)].querySelector('h1');if(t){t.tabIndex=-1;t.style.outline='0';t.focus({preventScroll:true})}}was=n;dispatchEvent(new CustomEvent('page:show',{detail:n}))};
+addEventListener('hashchange',show);document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash.slice(1)==was){menu(false);scrollTo(0,0)}});show()}</script>
+<script src="kit.js" onerror="document.querySelector('.stage').classList.remove('wait')"></script>
+<script>{const s=document.querySelector('.stage');if(!s.classList.contains('ready'))s.classList.remove('wait')}</script>
+<script src="fx.js"></script>
+</body></html>
